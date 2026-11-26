@@ -3,7 +3,7 @@ input, with v1's staff-error augmentation done on the GPU.
 
 Each cached crop is a context crop CONTEXT (1.5) times taller than the model
 window. The un-augmented input is its central window. The augmented one is
-v1's recipe (../v1-hfngl/augment.py), same constants: the window's height
+v1's recipe (../v1-hfngl-old/augment.py), same constants: the window's height
 scaled by up to +-20% and its centre shifted by up to +-15% of its height
 (what a wrong line-gap estimate does to a staff-derived crop), then a
 rotation of up to +-4 degrees, brightness +-15% and gaussian noise. v1
@@ -68,7 +68,7 @@ def batch_input(crops_u8, rng=None, device="cpu", out_h=IMG_H, shift_jitter=VERT
     """uint8 (B, ctx_h, out_w) or (B, C, ctx_h, out_w) tensor on device -> float
     (B, C, out_h, out_w) model input. Channel 0 is the image; any further channel
     (the box mask) gets the same geometry but no brightness or noise. out_w is the
-    crops' width: IMG_W for a note, wider for a whole neume (../v3-multinote)."""
+    crops' width: IMG_W for a note, wider for a whole neume (../v3-square-multi)."""
     x = crops_u8.to(device).float() / 255.0
     if x.dim() == 3:
         x = x.unsqueeze(1)

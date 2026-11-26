@@ -12,7 +12,7 @@ labels, not copied from older docs.
 | Algorithm #2 (`rodan_pitch_finder.py`) | Reimplementation of Rodan's pitch finder, kept as an independent baseline. Not scored against the labels yet. |
 | Ground truth | 2607 hand-labeled stave steps on 1873 glyphs across 13 Hufnagel pages. Stave steps only: there is no pitch-name or MEI ground truth, and no square-notation page is labeled. |
 | Algorithm #1 accuracy | 81.6% of labeled notes (2127/2607) get the right stave step. 73.0% of glyphs (1367/1873) get every note right. Per-page numbers are in [ANNOTATION_PROGRESS.md](ANNOTATION_PROGRESS.md). Recompute them with `scripts/score_stave_steps.py`. |
-| Stave-step CNN ([experiments/v1-hfngl](experiments/v1-hfngl/README.md)) | Single-note glyphs only. On the same 233 test glyphs, the classifier trained with augmentation beats algorithm #1: 93.6% vs 88.4% with hand-corrected staff lines, and 69.5% vs 55.8% with uncorrected ones. |
+| Stave-step CNN ([experiments/v1-hfngl-old](experiments/v1-hfngl-old/README.md)) | Single-note glyphs only. On the same 233 test glyphs, the classifier trained with augmentation beats algorithm #1: 93.6% vs 88.4% with hand-corrected staff lines, and 69.5% vs 55.8% with uncorrected ones. |
 | Staff lines | On 5 of the 13 pages, staff-finding was wrong enough that the lines were fixed by hand (`fix_stafflines.py`). `staff_finding_rerun/` holds a fresh staff-finding run for all 13 pages. |
 | Tests | 157 passing (`cd scripts && python -m pytest script_tests/`). |
 
@@ -163,6 +163,6 @@ A short summary, so the split of work is clear. The commit history has the detai
 - `fix_stafflines.py` and `check_stafflines.py`, and hand-fixed staff lines on 5
   pages. Rebuilt `MS025a-02` at the correct image scale. Fixed `staff_regroup` so
   that a zero-width staff line no longer crashes it.
-- The `experiments/v1-hfngl` stave-step CNN.
+- The `experiments/v1-hfngl-old` stave-step CNN.
 - `bbox-ground-truths/` (Gen's 18 folios), `staff_finding_rerun/`, and the data
   provenance section of the README.

@@ -1,5 +1,5 @@
 """v2 StepCNN / StepCNNClassifier: v1's architecture unchanged
-(../v1-hfngl/model.py), with the class range widened for square notation.
+(../v1-hfngl-old/model.py), with the class range widened for square notation.
 
 Stave step convention as v1: bottom staff line = 0, +2 per line up, odd = space.
 """
@@ -16,7 +16,7 @@ NUM_CLASSES = STEP_MAX - STEP_MIN + 1
 def _features(pool_rows=8, in_ch=1, pool_cols=1):
     """Identical to v1's backbone, including AdaptiveAvgPool2d((8,1)): keeping
     8 vertical bins is what stopped v1 from mode-collapsing. pool_cols > 1 keeps
-    horizontal bins too (../v3-multinote's NeumeCNN: where along a neume each note sits)."""
+    horizontal bins too (../v3-square-multi's NeumeCNN: where along a neume each note sits)."""
     return nn.Sequential(
         nn.Conv2d(in_ch, 16, 3, padding=1), nn.ReLU(), nn.MaxPool2d(2),  # 128x32 -> 64x16
         nn.Conv2d(16, 32, 3, padding=1), nn.ReLU(), nn.MaxPool2d(2),  # 64x16 -> 32x8

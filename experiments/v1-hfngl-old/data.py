@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]   # repo root
-HERE = Path(__file__).resolve().parent       # experiments/v1-hfngl/
+HERE = Path(__file__).resolve().parent       # experiments/v1-hfngl-old/
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import cv2

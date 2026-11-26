@@ -33,7 +33,7 @@ because conda's Python reports macOS 10.16 and pip skips the newer wheels.
 non-headless package, because the labeling GUIs need `cv2.imshow`.
 
 Page folders: the 13 labeled Hufnagel pages (listed as `REAL_LABELED_PAGES` in
-`experiments/v1-hfngl/data.py`; `McGill_MS234-064` is one of them), plus three
+`experiments/v1-hfngl-old/data.py`; `McGill_MS234-064` is one of them), plus three
 unlabeled samples: `Breviarium_ad_usum` and `Breviarium_ad_usum_crop` (two
 columns, the regrouping test case) and `GentAnt1475_0017_AC_rightcrop` (smaller
 notation).
@@ -382,7 +382,7 @@ gitignored.
 
 The three GUIs have no unit tests.
 
-### `experiments/v1-hfngl/` — stave-step CNN
+### `experiments/v1-hfngl-old/` — stave-step CNN
 
 Has its own README. It is a per-glyph CNN (regression and 10-way classifier) for
 **single-note** glyphs, trained on the 13 labeled pages. It reuses

@@ -43,7 +43,7 @@ scripts/
   score_stave_steps.py            score algorithm #1's stave steps against the hand labels
   script_tests/                   pytest unit tests
 <page folders>/                    input/ (image + IC XML + staff JSON), output/, and labels/ on labeled pages
-experiments/v1-hfngl/              stave-step CNN experiment (see its own README)
+experiments/v1-hfngl-old/          stave-step CNN experiment (see its own README)
 bbox-ground-truths/                Gen's neume-splitting bbox annotations (18 folios) the labeled pages were built from
 staff_finding_rerun/               fresh staff-finding run on the 13 labeled pages
 neumes-cheatsheet/                 neume class -> MEI/interval lookup CSV
@@ -68,9 +68,9 @@ documented as noisy/imprecise, and staff-finding is wrong often enough that
 (`scripts/fix_stafflines.py`). The only **human-verified ground truth**
 anywhere in this repo is the per-glyph stave **step** recorded in
 `<page>/labels/human_annotated_stave_steps.json`, for the 13 pages listed
-as `REAL_LABELED_PAGES` in `experiments/v1-hfngl/data.py` -- produced by a
+as `REAL_LABELED_PAGES` in `experiments/v1-hfngl-old/data.py` -- produced by a
 human clicking through each glyph via `scripts/annotate_notecenters.py`
-(see `experiments/v1-hfngl/README.md` for the train/test split built from
+(see `experiments/v1-hfngl-old/README.md` for the train/test split built from
 it). `staff_finding_rerun/` at the repo root holds a from-scratch rerun of
 the staff-finding model against all 13 labeled pages' images, kept
 separate from each page's own `input/` so later experiments can reuse a

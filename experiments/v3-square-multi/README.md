@@ -304,7 +304,7 @@ v2's data first (`../v2-square/README.md`: `fetch_sources.py`,
 
 ```
 cd ../v2-square/dataset && python build_crops.py --mode bbox --img-h 128   # every note: a superset of v2's cache
-cd ../../v3-multinote/dataset
+cd ../../v3-square-multi/dataset
 python build_neume_crops.py
 python build_neume_crops.py --context
 python build_neume_crops.py --pairs
