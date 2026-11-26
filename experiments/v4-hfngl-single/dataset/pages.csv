@@ -1,0 +1,15 @@
+manuscript,page,source,image,width,height,page_lines,n_glyphs,n_usable,n_notes,unit_px,step_px
+ms025,MS025a-01,labels,MS025a-01/input/fragmentarium_F-mtrk_rbsc_ms_medieval_025a_01.jp2_medium.jpg,1537,2049,5,254,248,359,12.5,13.78
+ms025,MS025a-02,labels,MS025a-02/input/fragmentarium_F-mtrk_rbsc_ms_medieval_025a_02.jp2_medium.jpg,1537,2049,5,221,213,334,14.0,13.72
+ms025,MS025b-01,labels,MS025b-01/input/fragmentarium_F-mtrk_rbsc_ms_medieval_025b_01.jp2_large.jpg,3075,4098,5,281,270,417,26.5,27.88
+ms234,McGill_MS234-064,labels,McGill_MS234-064/input/McGill_MS234-064.jpg,2154,2750,4,163,162,218,20.0,20.78
+ms234,MS234_p005,labels,MS234_p005/input/MS234 p.005.png,1064,1342,4,137,123,166,9.5,9.97
+antiphonal,Antiphonal_12v_hfngl,labels,Antiphonal_12v_hfngl/input/Antiphonal_12v_hfngl copy 2.jpg,795,1145,4,79,68,102,11.0,10.29
+antiphonal,Antiphonal_1v_hfngl,labels,Antiphonal_1v_hfngl/input/Antiphonal_1v_hfngl copy.jpg,1081,1585,4,96,88,110,13.25,14.43
+antiphonal,Antiphonal_44v_hfngl,labels,Antiphonal_44v_hfngl/input/Antiphonal_44v_hfngl copy.jpg,795,1145,4,88,74,91,11.0,10.31
+nzwt_msr03,NZ-Wt_MSR-03_013r,labels,NZ-Wt_MSR-03_013r/input/NZ-Wt MSR-03 013r copy.png,795,1145,4,74,61,77,12.0,11.04
+nzwt_msr03,NZ-Wt_MSR-03_065r,labels,NZ-Wt_MSR-03_065r/input/NZ-Wt MSR-03 065r copy.png,795,1145,4,101,71,95,12.0,10.32
+nzwt_msr03,NZ-Wt_MSR-03_109v,labels,NZ-Wt_MSR-03_109v/input/NZ-Wt MSR-03 109v copy.png,804,1135,4,98,87,113,9.0,10.25
+cantus1537,CantusMA1537_p22,labels,CantusMA1537_p22/input/wasserzeichen-projekte.jpeg,1000,1491,5,249,230,310,7.0,6.84
+windeshemense,Antiphonale_officii_Windeshemense_p009,labels,Antiphonale_officii_Windeshemense_p009/input/Antiphonale officii Windeshemense I p.009.png,1000,1326,4,167,68,81,13.0,9.55
+nzwt_msr03,NZ-Wt_MSR-03_001v,mei,experiments/v4-hfngl-single/dataset/images/NZ-Wt_MSR-03_001v.jpg,1081,1585,4,92,92,114,12.5,15.18

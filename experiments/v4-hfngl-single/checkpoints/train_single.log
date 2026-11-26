@@ -1,0 +1,14 @@
+v4-hfngl-single-scratch    test ms025          n= 408  exact  51.0%  (val  86.7% at epoch 126)   37.5s
+v4-hfngl-single-scratch    test ms234          n= 190  exact  81.6%  (val  94.1% at epoch 150)   41.4s
+v4-hfngl-single-scratch    test antiphonal     n= 165  exact  90.9%  (val  90.4% at epoch 134)   42.0s
+v4-hfngl-single-scratch    test nzwt_msr03     n= 231  exact  86.1%  (val  91.2% at epoch 134)   38.4s
+v4-hfngl-single-scratch    test cantus1537     n= 159  exact  50.3%  (val  93.0% at epoch 149)   42.3s
+v4-hfngl-single-scratch    test windeshemense  n=  56  exact  76.8%  (val  92.5% at epoch 133)   47.8s
+v4-hfngl-single-ft         test ms025          n= 408  exact  58.3%  (val  94.2% at epoch 38)   13.3s
+v4-hfngl-single-ft         test ms234          n= 190  exact  87.9%  (val  88.2% at epoch 45)   16.7s
+v4-hfngl-single-ft         test antiphonal     n= 165  exact  95.2%  (val  88.5% at epoch 45)   16.4s
+v4-hfngl-single-ft         test nzwt_msr03     n= 231  exact  92.6%  (val  87.1% at epoch 41)   15.7s
+v4-hfngl-single-ft         test cantus1537     n= 159  exact  56.0%  (val  93.0% at epoch 52)   17.0s
+v4-hfngl-single-ft         test windeshemense  n=  56  exact  92.9%  (val  88.4% at epoch 49)   19.0s
+wrote experiments/v4-hfngl-single/results/single_predictions.csv
+v4-hfngl-single-ft_all: every manuscript, val 87.8% at epoch 49

@@ -1,0 +1,29 @@
+Hufnagel: 14 pages, 2100 glyphs; usable 1855 (2587 notes)
+excluded: {'skipped': 135, 'incomplete_stave': 86, 'no_stave': 23, 'step_outlier': 1}
+
+manuscript     pages lines | glyphs single multi notes
+antiphonal         3     4 |    230    165    65   303
+cantus1537         1     5 |    230    159    71   310
+ms025              3     5 |    731    408   323  1110
+ms234              2     4 |    285    190    95   384
+nzwt_msr03         4     4 |    311    231    80   399
+windeshemense      1     4 |     68     56    12    81
+
+steps: {-2: 1, -1: 9, 0: 61, 1: 187, 2: 481, 3: 467, 4: 712, 5: 327, 6: 289, 7: 31, 8: 21, 9: 1}
+notes per glyph: {1: 1209, 2: 560, 3: 86}
+
+page                                     unit_px  step_px  step/unit
+MS025a-01                                   12.5     13.8      1.10
+MS025a-02                                   14.0     13.7      0.98
+MS025b-01                                   26.5     27.9      1.05
+McGill_MS234-064                            20.0     20.8      1.04
+MS234_p005                                   9.5     10.0      1.05
+Antiphonal_12v_hfngl                        11.0     10.3      0.94
+Antiphonal_1v_hfngl                         13.2     14.4      1.09
+Antiphonal_44v_hfngl                        11.0     10.3      0.94
+NZ-Wt_MSR-03_013r                           12.0     11.0      0.92
+NZ-Wt_MSR-03_065r                           12.0     10.3      0.86
+NZ-Wt_MSR-03_109v                            9.0     10.2      1.14
+CantusMA1537_p22                             7.0      6.8      0.98
+Antiphonale_officii_Windeshemense_p009      13.0      9.6      0.73
+NZ-Wt_MSR-03_001v                           12.5     15.2      1.21

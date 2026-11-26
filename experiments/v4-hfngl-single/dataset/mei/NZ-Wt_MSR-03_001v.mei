@@ -1,0 +1,941 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei
+    xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+    <meiHead>
+        <fileDesc>
+            <titleStmt>
+                <title>Antiphonal_1v_hfngl</title>
+            </titleStmt>
+            <pubStmt>
+                <unpub/>
+            </pubStmt>
+        </fileDesc>
+    </meiHead>
+    <music>
+        <facsimile xml:id="o1ki6mpo" type="transcription">
+            <surface xml:id="surface-0001" lrx="1081" lry="1585" ulx="0" uly="0">
+                <graphic xml:id="q1ubl2d3" target="Antiphonal_1v_hfngl.jpg" width="1081px" height="1585px"/>
+                <zone xml:id="sz-jsomr-stave-0" lrx="899" lry="231" rotate="1.261123" ulx="233" uly="124" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-0" lrx="265" lry="288" ulx="233" uly="256"/>
+                <zone xml:id="sz-jsomr-stave-1" lrx="896" lry="396" rotate="0.754066" ulx="220" uly="300" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-1" lrx="321" lry="388" ulx="233" uly="300"/>
+                <zone xml:id="sz-jsomr-stave-2" lrx="632" lry="575" ulx="243" uly="485" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-2" lrx="335" lry="541" ulx="247" uly="453"/>
+                <zone xml:id="sz-jsomr-stave-3" lrx="898" lry="753" rotate="-0.771179" ulx="237" uly="653" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-3" lrx="324" lry="744" ulx="237" uly="657"/>
+                <zone xml:id="sz-jsomr-stave-4" lrx="383" lry="939" rotate="-0.563065" ulx="237" uly="841" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-4" lrx="328" lry="937" ulx="237" uly="846"/>
+                <zone xml:id="sz-jsomr-stave-5" lrx="904" lry="1125" ulx="240" uly="1028" type="staff"/>
+                <zone xml:id="cz-jsomr-stave-5" lrx="327" lry="1115" ulx="240" uly="1028"/>
+                <zone xml:id="z-84bbceb26366" lrx="260" lry="143" ulx="234" uly="115"/>
+                <zone xml:id="z-3f5c7b517d2b" lrx="277" lry="219" ulx="253" uly="172"/>
+                <zone xml:id="z-8c53e5a9213c" lrx="309" lry="220" ulx="281" uly="172"/>
+                <zone xml:id="z-294bc4aae8cb" lrx="353" lry="218" ulx="313" uly="170"/>
+                <zone xml:id="z-6e0ee3b70535" lrx="383" lry="231" ulx="347" uly="203"/>
+                <zone xml:id="z-e4c71e2bdf9b" lrx="415" lry="228" ulx="385" uly="204"/>
+                <zone xml:id="z-6be247295f5b" lrx="456" lry="221" ulx="418" uly="174"/>
+                <zone xml:id="z-fe337ff061d9" lrx="483" lry="227" ulx="457" uly="204"/>
+                <zone xml:id="z-017e817e564d" lrx="515" lry="228" ulx="483" uly="203"/>
+                <zone xml:id="z-33b53db1b334" lrx="531" lry="224" ulx="518" uly="170"/>
+                <zone xml:id="z-eb1fd0501909" lrx="554" lry="193" ulx="531" uly="146"/>
+                <zone xml:id="z-2b82f48ce0e1" lrx="577" lry="197" ulx="553" uly="145"/>
+                <zone xml:id="z-4bf92d45e9e2" lrx="606" lry="207" ulx="581" uly="159"/>
+                <zone xml:id="z-2b208a8a6a26" lrx="633" lry="202" ulx="603" uly="175"/>
+                <zone xml:id="z-d768a055dbc8" lrx="698" lry="181" ulx="671" uly="132"/>
+                <zone xml:id="z-8089d5ef8bd5" lrx="841" lry="191" ulx="815" uly="147"/>
+                <zone xml:id="z-ac8b8d69b811" lrx="851" lry="229" ulx="827" uly="185"/>
+                <zone xml:id="z-f63dd6ccdc38" lrx="329" lry="368" ulx="302" uly="317"/>
+                <zone xml:id="z-e5334427fe5f" lrx="356" lry="384" ulx="331" uly="332"/>
+                <zone xml:id="z-2f66aa5d2c08" lrx="400" lry="394" ulx="373" uly="369"/>
+                <zone xml:id="z-eff1c4c76172" lrx="460" lry="396" ulx="415" uly="349"/>
+                <zone xml:id="z-9a988dd0aed5" lrx="490" lry="397" ulx="465" uly="348"/>
+                <zone xml:id="z-5d37ea901366" lrx="520" lry="400" ulx="495" uly="304"/>
+                <zone xml:id="z-360469309590" lrx="547" lry="400" ulx="520" uly="347"/>
+                <zone xml:id="z-17201549bc84" lrx="600" lry="357" ulx="572" uly="305"/>
+                <zone xml:id="z-2d8137008c1c" lrx="637" lry="372" ulx="612" uly="319"/>
+                <zone xml:id="z-14550ca6978c" lrx="673" lry="385" ulx="648" uly="333"/>
+                <zone xml:id="z-063029cd89f4" lrx="733" lry="399" ulx="685" uly="350"/>
+                <zone xml:id="z-f299fc3147b3" lrx="756" lry="400" ulx="733" uly="350"/>
+                <zone xml:id="z-979a7ef88fb7" lrx="801" lry="376" ulx="777" uly="323"/>
+                <zone xml:id="z-7de90b5e99ca" lrx="816" lry="345" ulx="794" uly="321"/>
+                <zone xml:id="z-71096803cd79" lrx="853" lry="366" ulx="817" uly="321"/>
+                <zone xml:id="z-303ceffc021a" lrx="886" lry="391" ulx="850" uly="353"/>
+                <zone xml:id="z-6751c61ce1a0" lrx="926" lry="372" ulx="885" uly="339"/>
+                <zone xml:id="z-6a512ce4e6b2" lrx="274" lry="568" ulx="247" uly="518"/>
+                <zone xml:id="z-3c58f0f206ba" lrx="321" lry="555" ulx="276" uly="504"/>
+                <zone xml:id="z-06fe95242be4" lrx="378" lry="580" ulx="352" uly="527"/>
+                <zone xml:id="z-830c3dee7596" lrx="423" lry="578" ulx="396" uly="525"/>
+                <zone xml:id="z-829c6e794089" lrx="458" lry="545" ulx="437" uly="493"/>
+                <zone xml:id="z-f2e5ab4e9fe8" lrx="480" lry="544" ulx="458" uly="493"/>
+                <zone xml:id="z-ae48d802c69d" lrx="508" lry="553" ulx="484" uly="503"/>
+                <zone xml:id="z-560dd46da1d1" lrx="543" lry="558" ulx="519" uly="504"/>
+                <zone xml:id="z-25c71ed650a9" lrx="566" lry="558" ulx="543" uly="533"/>
+                <zone xml:id="z-be5719a97652" lrx="607" lry="555" ulx="585" uly="507"/>
+                <zone xml:id="z-e9c0a09baf88" lrx="629" lry="577" ulx="612" uly="509"/>
+                <zone xml:id="z-1afb50655f19" lrx="740" lry="585" ulx="713" uly="529"/>
+                <zone xml:id="z-2f3b0b5afed2" lrx="770" lry="576" ulx="735" uly="546"/>
+                <zone xml:id="z-f871195afb87" lrx="824" lry="569" ulx="778" uly="501"/>
+                <zone xml:id="z-0f653d124132" lrx="893" lry="571" ulx="860" uly="512"/>
+                <zone xml:id="z-7d49b61aa452" lrx="927" lry="538" ulx="889" uly="510"/>
+                <zone xml:id="z-0ad79864fe10" lrx="293" lry="727" ulx="267" uly="676"/>
+                <zone xml:id="z-eda3accd5fab" lrx="320" lry="756" ulx="299" uly="652"/>
+                <zone xml:id="z-cd8ebd826af4" lrx="348" lry="714" ulx="313" uly="687"/>
+                <zone xml:id="z-17b7738081f0" lrx="395" lry="726" ulx="371" uly="673"/>
+                <zone xml:id="z-28f8130b9fee" lrx="432" lry="712" ulx="407" uly="660"/>
+                <zone xml:id="z-438eded35972" lrx="466" lry="707" ulx="438" uly="658"/>
+                <zone xml:id="z-f4993ed7837e" lrx="497" lry="724" ulx="473" uly="674"/>
+                <zone xml:id="z-a0e998564977" lrx="533" lry="697" ulx="492" uly="643"/>
+                <zone xml:id="z-263b24bd1d59" lrx="580" lry="689" ulx="551" uly="665"/>
+                <zone xml:id="z-fd0edf16e8dc" lrx="616" lry="703" ulx="591" uly="651"/>
+                <zone xml:id="z-5ecbf29e5b00" lrx="649" lry="726" ulx="619" uly="701"/>
+                <zone xml:id="z-e354a5328601" lrx="674" lry="734" ulx="648" uly="685"/>
+                <zone xml:id="z-522ed0bd50c3" lrx="704" lry="719" ulx="680" uly="669"/>
+                <zone xml:id="z-1ed660449fa4" lrx="748" lry="721" ulx="720" uly="667"/>
+                <zone xml:id="z-ea3e0e42d641" lrx="779" lry="736" ulx="740" uly="689"/>
+                <zone xml:id="z-d5a7bbf2d294" lrx="815" lry="736" ulx="793" uly="685"/>
+                <zone xml:id="z-b1372385c004" lrx="846" lry="736" ulx="824" uly="684"/>
+                <zone xml:id="z-eb93cf07a2e8" lrx="867" lry="695" ulx="847" uly="644"/>
+                <zone xml:id="z-d0ee1dba1eb3" lrx="901" lry="694" ulx="864" uly="645"/>
+                <zone xml:id="z-b7d5aa205d69" lrx="917" lry="680" ulx="896" uly="624"/>
+                <zone xml:id="z-de6c2e57b634" lrx="953" lry="679" ulx="915" uly="645"/>
+                <zone xml:id="z-abc4dd7ec496" lrx="290" lry="914" ulx="265" uly="860"/>
+                <zone xml:id="z-a1a3f7663212" lrx="379" lry="935" ulx="348" uly="864"/>
+                <zone xml:id="z-c845e1c99afd" lrx="528" lry="926" ulx="487" uly="873"/>
+                <zone xml:id="z-265429ddb4e9" lrx="567" lry="902" ulx="525" uly="830"/>
+                <zone xml:id="z-7ec0f1f25b80" lrx="598" lry="884" ulx="561" uly="829"/>
+                <zone xml:id="z-64d28fd21c39" lrx="648" lry="880" ulx="621" uly="828"/>
+                <zone xml:id="z-fa974b6de801" lrx="677" lry="931" ulx="656" uly="826"/>
+                <zone xml:id="z-571755f2aa0e" lrx="721" lry="896" ulx="692" uly="843"/>
+                <zone xml:id="z-29d574d9438c" lrx="758" lry="880" ulx="733" uly="827"/>
+                <zone xml:id="z-124519f31b6c" lrx="811" lry="865" ulx="785" uly="813"/>
+                <zone xml:id="z-583dc6112041" lrx="858" lry="880" ulx="832" uly="828"/>
+                <zone xml:id="z-d7853fccef4f" lrx="915" lry="879" ulx="876" uly="830"/>
+                <zone xml:id="z-033035107553" lrx="946" lry="885" ulx="908" uly="852"/>
+                <zone xml:id="z-40cf91c77b85" lrx="266" lry="1052" ulx="236" uly="1019"/>
+                <zone xml:id="z-c5b63223e66a" lrx="289" lry="1114" ulx="265" uly="1061"/>
+                <zone xml:id="z-9664daa9303d" lrx="325" lry="1095" ulx="300" uly="1072"/>
+                <zone xml:id="z-130d14157fe8" lrx="367" lry="1114" ulx="342" uly="1059"/>
+                <zone xml:id="z-cf75f909b2fd" lrx="404" lry="1087" ulx="380" uly="1034"/>
+                <zone xml:id="z-787296ae2d81" lrx="446" lry="1087" ulx="421" uly="1034"/>
+                <zone xml:id="z-310b975f3b10" lrx="485" lry="1122" ulx="460" uly="1073"/>
+                <zone xml:id="z-a6186acef63c" lrx="531" lry="1101" ulx="488" uly="1059"/>
+                <zone xml:id="z-030e7e556043" lrx="576" lry="1123" ulx="537" uly="1072"/>
+                <zone xml:id="z-5448dbcd1fe5" lrx="619" lry="1133" ulx="577" uly="1086"/>
+                <zone xml:id="z-c850554340be" lrx="665" lry="1134" ulx="622" uly="1087"/>
+                <zone xml:id="z-2ae55b28eb36" lrx="695" lry="1110" ulx="671" uly="1056"/>
+                <zone xml:id="z-85dca0e085cc" lrx="749" lry="1091" ulx="707" uly="1042"/>
+                <zone xml:id="z-16b935466db4" lrx="771" lry="1091" ulx="749" uly="1041"/>
+                <zone xml:id="z-473c97593bac" lrx="819" lry="1101" ulx="794" uly="1051"/>
+                <zone xml:id="z-c7070c09dcb8" lrx="892" lry="1076" ulx="854" uly="1026"/>
+                <zone xml:id="z-e9dcf0d864c4" lrx="937" lry="1070" ulx="895" uly="1043"/>
+                <zone xml:id="zone-syl-68d0efe680a9" lrx="272" lry="291" ulx="235" uly="226"/>
+                <zone xml:id="zone-syl-1a241fea903d" lrx="293" lry="291" ulx="273" uly="226"/>
+                <zone xml:id="zone-syl-49889c0025ec" lrx="367" lry="297" ulx="327" uly="226"/>
+                <zone xml:id="z-6e0ee3b70535-1" lrx="364" lry="230" ulx="346" uly="202"/>
+                <zone xml:id="zone-syl-1868fd2faab1" lrx="409" lry="291" ulx="373" uly="226"/>
+                <zone xml:id="zone-syl-859eaca8fe86" lrx="439" lry="291" ulx="411" uly="226"/>
+                <zone xml:id="z-6be247295f5b-0" lrx="462" lry="221" ulx="424" uly="174"/>
+                <zone xml:id="zone-syl-793aed31cc69" lrx="468" lry="291" ulx="441" uly="226"/>
+                <zone xml:id="zone-syl-31b42a26990f" lrx="515" lry="291" ulx="469" uly="226"/>
+                <zone xml:id="zone-syl-6c88b0583864" lrx="577" lry="291" ulx="544" uly="226"/>
+                <zone xml:id="zone-syl-fb172a143473" lrx="592" lry="291" ulx="577" uly="226"/>
+                <zone xml:id="zone-syl-d4a70fc45614" lrx="621" lry="291" ulx="603" uly="226"/>
+                <zone xml:id="zone-syl-3f0c0d4a0346" lrx="663" lry="291" ulx="641" uly="226"/>
+                <zone xml:id="zone-syl-98f715cb16cd" lrx="809" lry="288" ulx="731" uly="107"/>
+                <zone xml:id="zone-syl-e1693c9b0306" lrx="323" lry="467" ulx="307" uly="401"/>
+                <zone xml:id="zone-syl-939263e36d89" lrx="356" lry="467" ulx="326" uly="401"/>
+                <zone xml:id="zone-syl-87bf717d7af3" lrx="396" lry="467" ulx="359" uly="401"/>
+                <zone xml:id="zone-syl-bee5864bf708" lrx="441" lry="469" ulx="401" uly="403"/>
+                <zone xml:id="zone-syl-e5d7d3259030" lrx="499" lry="468" ulx="435" uly="402"/>
+                <zone xml:id="zone-syl-2593a4e22c25" lrx="549" lry="468" ulx="504" uly="402"/>
+                <zone xml:id="zone-syl-90df6451da3c" lrx="592" lry="468" ulx="552" uly="402"/>
+                <zone xml:id="zone-syl-a8f9aa0e11fc" lrx="634" lry="469" ulx="594" uly="403"/>
+                <zone xml:id="zone-syl-87d8cb338bba" lrx="686" lry="469" ulx="646" uly="403"/>
+                <zone xml:id="zone-syl-a53c90788086" lrx="716" lry="469" ulx="686" uly="403"/>
+                <zone xml:id="zone-syl-d8b50f53f356" lrx="741" lry="470" ulx="711" uly="404"/>
+                <zone xml:id="zone-syl-b01dfdf6c3ba" lrx="780" lry="469" ulx="744" uly="403"/>
+                <zone xml:id="zone-syl-5caafbb2617c" lrx="854" lry="469" ulx="818" uly="403"/>
+                <zone xml:id="zone-syl-ab6d0884771c" lrx="881" lry="471" ulx="836" uly="405"/>
+                <zone xml:id="z-303ceffc021a-0" lrx="894" lry="394" ulx="858" uly="356"/>
+                <zone xml:id="zone-syl-79b82aaf5906" lrx="266" lry="650" ulx="244" uly="575"/>
+                <zone xml:id="zone-syl-c6def22f69a1" lrx="289" lry="650" ulx="267" uly="575"/>
+                <zone xml:id="z-3c58f0f206ba-0" lrx="323" lry="546" ulx="278" uly="495"/>
+                <zone xml:id="zone-syl-da23efd271e1" lrx="390" lry="650" ulx="351" uly="575"/>
+                <zone xml:id="zone-syl-e3a0f8bac77c" lrx="414" lry="650" ulx="392" uly="575"/>
+                <zone xml:id="zone-syl-70baccb97d76" lrx="537" lry="650" ulx="513" uly="575"/>
+                <zone xml:id="zone-syl-c13b585912ef" lrx="556" lry="650" ulx="533" uly="575"/>
+                <zone xml:id="zone-syl-06d7787e95a2" lrx="779" lry="645" ulx="704" uly="586"/>
+                <zone xml:id="z-2f3b0b5afed2-0" lrx="754" lry="593" ulx="736" uly="563"/>
+                <zone xml:id="zone-syl-349cbf8d89f6" lrx="895" lry="645" ulx="845" uly="586"/>
+                <zone xml:id="zone-syl-1dde8193a981" lrx="309" lry="822" ulx="241" uly="764"/>
+                <zone xml:id="zone-syl-219eee8cfac4" lrx="336" lry="822" ulx="286" uly="764"/>
+                <zone xml:id="zone-syl-f2012b8ff29a" lrx="410" lry="822" ulx="373" uly="764"/>
+                <zone xml:id="zone-syl-c361c72bd9db" lrx="409" lry="822" ulx="377" uly="764"/>
+                <zone xml:id="zone-syl-aeb0764df35d" lrx="447" lry="824" ulx="409" uly="766"/>
+                <zone xml:id="zone-syl-b41947ebe026" lrx="476" lry="823" ulx="447" uly="765"/>
+                <zone xml:id="zone-syl-6eb8f1aa501c" lrx="579" lry="823" ulx="516" uly="765"/>
+                <zone xml:id="zone-syl-0b3f92d59e64" lrx="613" lry="819" ulx="582" uly="761"/>
+                <zone xml:id="zone-syl-730063edc824" lrx="642" lry="818" ulx="615" uly="760"/>
+                <zone xml:id="zone-syl-6145d9a78e51" lrx="678" lry="818" ulx="642" uly="760"/>
+                <zone xml:id="zone-syl-61f56a22a20d" lrx="747" lry="819" ulx="726" uly="761"/>
+                <zone xml:id="zone-syl-46262c8d62e2" lrx="808" lry="817" ulx="782" uly="759"/>
+                <zone xml:id="zone-syl-b9a39ece0ec9" lrx="861" lry="822" ulx="822" uly="764"/>
+                <zone xml:id="zone-syl-531a6d287ace" lrx="918" lry="816" ulx="899" uly="758"/>
+                <zone xml:id="zone-syl-23cfbdf6fe13" lrx="267" lry="1007" ulx="244" uly="949"/>
+                <zone xml:id="zone-syl-548a2974af01" lrx="570" lry="1007" ulx="486" uly="943"/>
+                <zone xml:id="zone-syl-92e542cbbffd" lrx="654" lry="1007" ulx="570" uly="943"/>
+                <zone xml:id="zone-syl-44c0b2bc1b07" lrx="722" lry="1002" ulx="664" uly="947"/>
+                <zone xml:id="zone-syl-dcec0acc097b" lrx="762" lry="1001" ulx="726" uly="946"/>
+                <zone xml:id="zone-syl-6b9eef251ca9" lrx="821" lry="1001" ulx="762" uly="946"/>
+                <zone xml:id="zone-syl-d0881aa304db" lrx="910" lry="1007" ulx="843" uly="943"/>
+                <zone xml:id="zone-syl-0569e5ca085f" lrx="268" lry="1203" ulx="241" uly="1129"/>
+                <zone xml:id="zone-syl-a21e6c1ffba5" lrx="312" lry="1203" ulx="270" uly="1129"/>
+                <zone xml:id="zone-syl-5ee465dee467" lrx="378" lry="1203" ulx="322" uly="1129"/>
+                <zone xml:id="zone-syl-544c14c10820" lrx="409" lry="1203" ulx="373" uly="1129"/>
+                <zone xml:id="zone-syl-f95e81829af7" lrx="442" lry="1203" ulx="406" uly="1129"/>
+                <zone xml:id="zone-syl-d5f4a000f096" lrx="501" lry="1203" ulx="457" uly="1129"/>
+                <zone xml:id="zone-syl-809e1c2050fd" lrx="527" lry="1203" ulx="501" uly="1129"/>
+                <zone xml:id="z-a6186acef63c-0" lrx="536" lry="1113" ulx="493" uly="1071"/>
+                <zone xml:id="zone-syl-93134dee7dc7" lrx="589" lry="1223" ulx="545" uly="1129"/>
+                <zone xml:id="zone-syl-e4cee3ba9959" lrx="619" lry="1203" ulx="561" uly="1129"/>
+                <zone xml:id="z-5448dbcd1fe5-0" lrx="624" lry="1143" ulx="582" uly="1096"/>
+                <zone xml:id="zone-syl-9b8540692290" lrx="673" lry="1223" ulx="619" uly="1129"/>
+                <zone xml:id="zone-syl-4a6d548fd43d" lrx="702" lry="1223" ulx="673" uly="1129"/>
+                <zone xml:id="zone-syl-23e03f5fdf1b" lrx="746" lry="1223" ulx="702" uly="1129"/>
+                <zone xml:id="zone-syl-75a4891e44d8" lrx="790" lry="1223" ulx="746" uly="1129"/>
+                <zone xml:id="zone-syl-6610105b0110" lrx="822" lry="1199" ulx="762" uly="1125"/>
+                <zone xml:id="zone-syl-8de897696064" lrx="907" lry="1223" ulx="835" uly="1129"/>
+                <zone xml:id="i7pfgis" lrx="877" lry="575" ulx="722" uly="485"/>
+                <zone xml:id="l1mjtt3" lrx="337" lry="193" ulx="317" uly="179"/>
+                <zone xml:id="r14br2tf" lrx="323" lry="289" ulx="297" uly="218"/>
+                <zone xml:id="p103ka98" lrx="337" lry="208" ulx="317" uly="194"/>
+                <zone xml:id="e1dxcbhw" lrx="377" lry="239" ulx="357" uly="225"/>
+                <zone xml:id="q174387z" lrx="578" lry="177" ulx="558" uly="163"/>
+                <zone xml:id="w1b9crl6" lrx="583" lry="287" ulx="560" uly="224"/>
+                <zone xml:id="nk7oxy0" lrx="657" lry="190" ulx="637" uly="176"/>
+                <zone xml:id="ti0bfly" lrx="639" lry="291" ulx="620" uly="226"/>
+                <zone xml:id="k18t7dse" lrx="887" lry="206" ulx="867" uly="192"/>
+                <zone xml:id="q9d0xcn" lrx="905" lry="289" ulx="834" uly="239"/>
+                <zone xml:id="u46bl16" lrx="913" lry="171" ulx="892" uly="156"/>
+                <zone xml:id="n162fsxo" lrx="285" lry="329" ulx="265" uly="315"/>
+                <zone xml:id="t1mip3r5" lrx="307" lry="466" ulx="237" uly="400"/>
+                <zone xml:id="p15fukzf" lrx="438" lry="378" ulx="418" uly="364"/>
+                <zone xml:id="hk0q5au" lrx="514" lry="573" ulx="444" uly="398"/>
+                <zone xml:id="zwcf1w8" lrx="455" lry="367" ulx="435" uly="353"/>
+                <zone xml:id="fvvykge" lrx="437" lry="467" ulx="392" uly="401"/>
+                <zone xml:id="z5gzzsx" lrx="674" lry="355" ulx="654" uly="341"/>
+                <zone xml:id="f1mhlqgk" lrx="689" lry="469" ulx="631" uly="403"/>
+                <zone xml:id="hcl1syz" lrx="711" lry="384" ulx="691" uly="370"/>
+                <zone xml:id="n1armwyh" lrx="719" lry="469" ulx="701" uly="403"/>
+                <zone xml:id="vwrv7ff" lrx="725" lry="370" ulx="705" uly="356"/>
+                <zone xml:id="m152lxvb" lrx="838" lry="343" ulx="818" uly="329"/>
+                <zone xml:id="snkhk0" lrx="836" lry="468" ulx="807" uly="402"/>
+                <zone xml:id="a6kvw24" lrx="838" lry="357" ulx="818" uly="343"/>
+                <zone xml:id="u1d14sh9" lrx="500" lry="524" ulx="480" uly="510"/>
+                <zone xml:id="a1wz1g29" lrx="513" lry="650" ulx="490" uly="575"/>
+                <zone xml:id="t1sniplx" lrx="447" lry="522" ulx="427" uly="508"/>
+                <zone xml:id="q1xrs54n" lrx="780" lry="357" ulx="760" uly="343"/>
+                <zone xml:id="n49m868" lrx="798" lry="548" ulx="778" uly="534"/>
+                <zone xml:id="t11bvu2n" lrx="837" lry="645" ulx="778" uly="586"/>
+                <zone xml:id="h1y1o9j4" lrx="820" lry="521" ulx="800" uly="507"/>
+                <zone xml:id="it1qrrp" lrx="337" lry="710" ulx="317" uly="696"/>
+                <zone xml:id="o1bdftop" lrx="354" lry="822" ulx="313" uly="764"/>
+                <zone xml:id="oqjev6s" lrx="393" lry="704" ulx="373" uly="690"/>
+                <zone xml:id="u1qo4kt9" lrx="376" lry="824" ulx="358" uly="766"/>
+                <zone xml:id="b1v55918" lrx="511" lry="683" ulx="491" uly="669"/>
+                <zone xml:id="h74l7uj" lrx="517" lry="824" ulx="484" uly="766"/>
+                <zone xml:id="o1q1mhn2" lrx="585" lry="926" ulx="515" uly="751"/>
+                <zone xml:id="o1gg80zq" lrx="525" lry="669" ulx="505" uly="655"/>
+                <zone xml:id="m1ga7ook" lrx="759" lry="718" ulx="739" uly="704"/>
+                <zone xml:id="s193kbja" lrx="766" lry="817" ulx="749" uly="759"/>
+                <zone xml:id="i16uo5lq" lrx="772" lry="708" ulx="752" uly="694"/>
+                <zone xml:id="r17wzi3a" lrx="841" lry="707" ulx="821" uly="693"/>
+                <zone xml:id="x1df3zzb" lrx="840" lry="817" ulx="808" uly="759"/>
+                <zone xml:id="u85vnnc" lrx="866" lry="662" ulx="846" uly="648"/>
+                <zone xml:id="a1mx0ipg" lrx="873" lry="816" ulx="846" uly="758"/>
+                <zone xml:id="qqjq8dp" lrx="881" lry="683" ulx="861" uly="669"/>
+                <zone xml:id="w105kjjp" lrx="894" lry="816" ulx="876" uly="758"/>
+                <zone xml:id="oe5znqm" lrx="899" lry="663" ulx="879" uly="649"/>
+                <zone xml:id="t17f9un1" lrx="594" lry="673" ulx="574" uly="659"/>
+                <zone xml:id="g1ytblqw" lrx="863" lry="695" ulx="843" uly="681"/>
+                <zone xml:id="p1ji9vuq" lrx="330" lry="886" ulx="310" uly="872"/>
+                <zone xml:id="vufa884" lrx="292" lry="1007" ulx="270" uly="949"/>
+                <zone xml:id="r15ttxjk" lrx="337" lry="906" ulx="317" uly="892"/>
+                <zone xml:id="x113ezzp" lrx="312" lry="1007" ulx="293" uly="949"/>
+                <zone xml:id="r1450zt5" lrx="511" lry="858" ulx="491" uly="843"/>
+                <zone xml:id="l19gyysi" lrx="916" lry="932" rotate="-0.563065" ulx="477" uly="837"/>
+                <zone xml:id="a1o343rt" lrx="524" lry="892" ulx="504" uly="878"/>
+                <zone xml:id="givmoby" lrx="512" lry="1003" ulx="426" uly="948"/>
+                <zone xml:id="kg3iizf" lrx="510" lry="909" ulx="490" uly="895"/>
+                <zone xml:id="w1eid7ld" lrx="547" lry="892" ulx="527" uly="878"/>
+                <zone xml:id="amfvnbb" lrx="622" lry="1107" ulx="552" uly="932"/>
+                <zone xml:id="s1d8szwy" lrx="564" lry="851" ulx="544" uly="837"/>
+                <zone xml:id="y1poronq" lrx="527" lry="1004" ulx="510" uly="949"/>
+                <zone xml:id="htcwwup" lrx="582" lry="879" ulx="562" uly="865"/>
+                <zone xml:id="n7mrqds" lrx="591" lry="1002" ulx="529" uly="947"/>
+                <zone xml:id="v5a1hr7" lrx="595" lry="855" ulx="575" uly="841"/>
+                <zone xml:id="n15qedzl" lrx="645" lry="852" ulx="625" uly="838"/>
+                <zone xml:id="t1kzb6vd" lrx="653" lry="1003" ulx="594" uly="948"/>
+                <zone xml:id="m6eunuh" lrx="899" lry="861" ulx="879" uly="847"/>
+                <zone xml:id="s1anofoh" lrx="916" lry="1001" ulx="879" uly="946"/>
+                <zone xml:id="cwve20v" lrx="914" lry="847" ulx="894" uly="833"/>
+                <zone xml:id="q1qlkvht" lrx="560" lry="1107" ulx="540" uly="1093"/>
+                <zone xml:id="wt451j" lrx="562" lry="1202" ulx="526" uly="1128"/>
+                <zone xml:id="i548n4a" lrx="575" lry="1094" ulx="555" uly="1080"/>
+                <zone xml:id="ziqb6nr" lrx="647" lry="1126" ulx="627" uly="1112"/>
+                <zone xml:id="fsoayya" lrx="650" lry="1203" ulx="618" uly="1129"/>
+                <zone xml:id="t4vdadd" lrx="660" lry="1108" ulx="640" uly="1094"/>
+                <zone xml:id="y146rjhe" lrx="693" lry="1080" ulx="673" uly="1066"/>
+                <zone xml:id="e1vrh95" lrx="685" lry="1203" ulx="663" uly="1129"/>
+                <zone xml:id="p1eog51a" lrx="732" lry="1074" ulx="712" uly="1060"/>
+                <zone xml:id="vo32aj2" lrx="729" lry="1203" ulx="686" uly="1129"/>
+                <zone xml:id="jla734y" lrx="745" lry="1060" ulx="725" uly="1046"/>
+                <zone xml:id="f1we9v5p" lrx="775" lry="1061" ulx="755" uly="1047"/>
+                <zone xml:id="l16a9s5m" lrx="761" lry="1201" ulx="729" uly="1127"/>
+                <zone xml:id="c15qkp3h" lrx="850" lry="1082" ulx="830" uly="1068"/>
+                <zone xml:id="i5hipna" lrx="849" lry="1203" ulx="828" uly="1129"/>
+                <zone xml:id="z1bg8of7" lrx="876" lry="1060" ulx="856" uly="1046"/>
+                <zone xml:id="f1u28euk" lrx="908" lry="1200" ulx="853" uly="1126"/>
+                <zone xml:id="xhuo1yi" lrx="890" lry="1049" ulx="870" uly="1035"/>
+                <zone xml:id="q1q5i3on" lrx="643" lry="1065" ulx="622" uly="1050"/>
+                <zone xml:id="o5g5pem" lrx="556" lry="291" ulx="531" uly="226"/>
+                <zone xml:id="rl47c9i" lrx="454" lry="650" ulx="427" uly="575"/>
+                <zone xml:id="b14lxjhw" lrx="490" lry="650" ulx="458" uly="575"/>
+                <zone xml:id="w2r5z99" lrx="579" lry="650" ulx="557" uly="575"/>
+                <zone xml:id="s1sgfwrr" lrx="716" lry="818" ulx="673" uly="760"/>
+                <zone xml:id="n1pt4krj" lrx="877" lry="1000" ulx="823" uly="945"/>
+                <zone xml:id="mphlc82" lrx="807" lry="472" ulx="780" uly="406"/>
+            </surface>
+        </facsimile>
+        <body>
+            <mdiv xml:id="aeq56ul">
+                <score xml:id="bis26ff">
+                    <scoreDef xml:id="e188azv9">
+                        <staffGrp xml:id="f10fore3">
+                            <staffDef xml:id="staffdef-e0631a278c5b" n="1" notationtype="neume.hufnagel" lines="4" clef.shape="C" clef.line="3"/>
+                        </staffGrp>
+                    </scoreDef>
+                    <section xml:id="o1vetjlp">
+                        <staff n="1">
+                            <layer n="1">
+                                <pb xml:id="m-67d6bf10-6ee5-482f-8d93-f7bc7f9005b9" facs="#surface-0001"/>
+                                <sb n="1" facs="#sz-jsomr-stave-0" xml:id="sb-sz-jsomr-stave-0"/>
+                                <clef xml:id="clef-64dd23269a98" facs="#cz-jsomr-stave-0" shape="F" line="2"/>
+                                <clef xml:id="clef-84bbceb26366" facs="#z-84bbceb26366" shape="C" line="4"/>
+                                <syllable xml:id="syllable-3f5c7b517d2b">
+                                    <syl xml:id="syl-8da689571b71" facs="#zone-syl-68d0efe680a9">al</syl>
+                                    <neume xml:id="neume-3f5c7b517d2b" facs="#z-3f5c7b517d2b">
+                                        <nc xml:id="nc-3f5c7b517d2b" facs="#z-3f5c7b517d2b" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-8c53e5a9213c">
+                                    <syl xml:id="syl-a0b51d511ebb" facs="#zone-syl-1a241fea903d">le</syl>
+                                    <neume xml:id="neume-8c53e5a9213c" facs="#z-8c53e5a9213c">
+                                        <nc xml:id="nc-8c53e5a9213c" facs="#z-8c53e5a9213c" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="d1vv92x8">
+                                    <syl xml:id="n1cbtpt2" facs="#r14br2tf">lu</syl>
+                                    <neume xml:id="p5inou6">
+                                        <nc xml:id="px2h0uq" facs="#l1mjtt3" oct="3" pname="f"/>
+                                        <nc xml:id="tug3rkz" facs="#p103ka98" oct="3" pname="e" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="ccdhutg">
+                                    <syl xml:id="syl-bf0176bdea17" facs="#zone-syl-49889c0025ec">ya</syl>
+                                    <neume xml:id="o1ysg48l">
+                                        <nc xml:id="nc-6e0ee3b70535-1" facs="#z-6e0ee3b70535-1" oct="3" pname="d"/>
+                                        <nc xml:id="i1rak0ac" facs="#e1dxcbhw" oct="3" pname="c" tilt="n"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-e4c71e2bdf9b">
+                                    <syl xml:id="syl-9212d6720c28" facs="#zone-syl-1868fd2faab1">al</syl>
+                                    <neume xml:id="neume-e4c71e2bdf9b" facs="#z-e4c71e2bdf9b">
+                                        <nc xml:id="nc-e4c71e2bdf9b" facs="#z-e4c71e2bdf9b" oct="3" pname="d"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-6be247295f5b">
+                                    <syl xml:id="syl-904271d9588c" facs="#zone-syl-859eaca8fe86">le</syl>
+                                    <neume xml:id="neume-6be247295f5b" facs="#z-6be247295f5b">
+                                        <nc xml:id="nc-6be247295f5b" facs="#z-6be247295f5b-0" oct="3" pname="f" tilt="s"/>
+                                        <nc xml:id="nc-6be247295f5b-1" facs="#z-6be247295f5b-0" oct="3" pname="e" tilt="n" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-fe337ff061d9">
+                                    <syl xml:id="syl-fb61af1d8aa6" facs="#zone-syl-793aed31cc69">lu</syl>
+                                    <neume xml:id="neume-fe337ff061d9" facs="#z-fe337ff061d9">
+                                        <nc xml:id="nc-fe337ff061d9" facs="#z-fe337ff061d9" oct="3" pname="d"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-017e817e564d">
+                                    <syl xml:id="syl-b5d9ae6e253a" facs="#zone-syl-31b42a26990f">ya</syl>
+                                    <neume xml:id="neume-017e817e564d" facs="#z-017e817e564d">
+                                        <nc xml:id="nc-017e817e564d" facs="#z-017e817e564d" oct="3" pname="d"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-33b53db1b334" facs="#z-33b53db1b334" form="maxima"/>
+                                <syllable xml:id="f1sv4un9">
+                                    <neume xml:id="neume-eb1fd0501909" facs="#z-eb1fd0501909">
+                                        <nc xml:id="nc-eb1fd0501909" facs="#z-eb1fd0501909" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="m11qmumr" facs="#o5g5pem">E</syl>
+                                </syllable>
+                                <syllable xml:id="rkpb9h2">
+                                    <neume xml:id="t1gcrf6s">
+                                        <nc xml:id="u16kfe4s" facs="#q174387z" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="s1uh6qzl" facs="#w1b9crl6">u</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-4bf92d45e9e2">
+                                    <syl xml:id="syl-3486936ed7c3" facs="#zone-syl-fb172a143473">o</syl>
+                                    <neume xml:id="neume-4bf92d45e9e2" facs="#z-4bf92d45e9e2">
+                                        <nc xml:id="nc-4bf92d45e9e2" facs="#z-4bf92d45e9e2" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-2b208a8a6a26">
+                                    <neume xml:id="neume-2b208a8a6a26" facs="#z-2b208a8a6a26">
+                                        <nc xml:id="nc-2b208a8a6a26" facs="#z-2b208a8a6a26" oct="3" pname="f"/>
+                                    </neume>
+                                    <syl xml:id="syl-c69fc9cadc60" facs="#zone-syl-d4a70fc45614">u</syl>
+                                </syllable>
+                                <syllable xml:id="o19lvvkx">
+                                    <syl xml:id="p1m1q5cj" facs="#ti0bfly">a</syl>
+                                    <neume xml:id="q1uvk7h3">
+                                        <nc xml:id="r16wrotx" facs="#nk7oxy0" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-d768a055dbc8">
+                                    <syl xml:id="syl-5001526bcff2" facs="#zone-syl-3f0c0d4a0346">e</syl>
+                                    <neume xml:id="neume-d768a055dbc8" facs="#z-d768a055dbc8">
+                                        <nc xml:id="nc-d768a055dbc8" facs="#z-d768a055dbc8" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <clef xml:id="clef-8089d5ef8bd5" facs="#z-8089d5ef8bd5" shape="F" line="3"/>
+                                <syllable xml:id="syllable-ac8b8d69b811">
+                                    <syl xml:id="syl-1f4145999a62" facs="#zone-syl-98f715cb16cd">A</syl>
+                                    <neume xml:id="neume-ac8b8d69b811" facs="#z-ac8b8d69b811">
+                                        <nc xml:id="nc-ac8b8d69b811" facs="#z-ac8b8d69b811" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="lh9gixt">
+                                    <syl xml:id="mo19b7q" facs="#q9d0xcn">ma</syl>
+                                    <neume xml:id="n13sey3k">
+                                        <nc xml:id="oafaymq" facs="#k18t7dse" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <custos oct="3" pname="g" xml:id="vtbljlv" facs="#u46bl16"/>
+                                <sb n="2" facs="#sz-jsomr-stave-1" xml:id="sb-sz-jsomr-stave-1"/>
+                                <clef xml:id="clef-a8dc036b5d24" facs="#cz-jsomr-stave-1" shape="F" line="3"/>
+                                <syllable xml:id="oeaecyu">
+                                    <syl xml:id="pcfohuf" facs="#t1mip3r5">vit</syl>
+                                    <neume xml:id="q1nvxw9y">
+                                        <nc xml:id="r1rsbgqk" facs="#n162fsxo" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-f63dd6ccdc38">
+                                    <neume xml:id="neume-f63dd6ccdc38" facs="#z-f63dd6ccdc38">
+                                        <nc xml:id="nc-f63dd6ccdc38" facs="#z-f63dd6ccdc38" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="syl-4d53585b5c12" facs="#zone-syl-e1693c9b0306">e</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-e5334427fe5f">
+                                    <syl xml:id="syl-5725ac08f902" facs="#zone-syl-939263e36d89">um</syl>
+                                    <neume xml:id="neume-e5334427fe5f" facs="#z-e5334427fe5f">
+                                        <nc xml:id="nc-e5334427fe5f" facs="#z-e5334427fe5f" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-2f66aa5d2c08">
+                                    <syl xml:id="syl-af5913f8ee98" facs="#zone-syl-87bf717d7af3">do</syl>
+                                    <neume xml:id="neume-2f66aa5d2c08" facs="#z-2f66aa5d2c08">
+                                        <nc xml:id="nc-2f66aa5d2c08" facs="#z-2f66aa5d2c08" oct="3" pname="c"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="anz20dj">
+                                    <syl xml:id="b1ghow09" facs="#fvvykge">mi</syl>
+                                    <neume xml:id="mf5ry7s">
+                                        <nc xml:id="t16u1v3t" facs="#p15fukzf" oct="3" pname="c"/>
+                                        <nc xml:id="dza04ft" facs="#zwcf1w8" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-9a988dd0aed5">
+                                    <syl xml:id="syl-c1febdbdc7a3" facs="#zone-syl-e5d7d3259030">nus</syl>
+                                    <neume xml:id="neume-9a988dd0aed5" facs="#z-9a988dd0aed5">
+                                        <nc xml:id="nc-9a988dd0aed5" facs="#z-9a988dd0aed5" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-5d37ea901366" facs="#z-5d37ea901366" form="maxima"/>
+                                <syllable xml:id="syllable-360469309590">
+                                    <syl xml:id="syl-efe59bf31d61" facs="#zone-syl-2593a4e22c25">et</syl>
+                                    <neume xml:id="neume-360469309590" facs="#z-360469309590">
+                                        <nc xml:id="nc-360469309590" facs="#z-360469309590" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-17201549bc84">
+                                    <syl xml:id="syl-ef2816838b21" facs="#zone-syl-90df6451da3c">or</syl>
+                                    <neume xml:id="neume-17201549bc84" facs="#z-17201549bc84">
+                                        <nc xml:id="nc-17201549bc84" facs="#z-17201549bc84" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-2d8137008c1c">
+                                    <syl xml:id="syl-7e016e1428d6" facs="#zone-syl-a8f9aa0e11fc">na</syl>
+                                    <neume xml:id="neume-2d8137008c1c" facs="#z-2d8137008c1c">
+                                        <nc xml:id="nc-2d8137008c1c" facs="#z-2d8137008c1c" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="a1l65o02">
+                                    <syl xml:id="bhfap5m" facs="#f1mhlqgk">vit</syl>
+                                    <neume xml:id="c1mr8dqy">
+                                        <nc xml:id="dpekx6w" facs="#z5gzzsx" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="y1env0gw">
+                                    <neume xml:id="kz81jj8">
+                                        <nc xml:id="li8eu40" facs="#hcl1syz" oct="3" pname="c"/>
+                                        <nc xml:id="z1h5o2we" facs="#vwrv7ff" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="j392f11" facs="#n1armwyh">e</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-f299fc3147b3">
+                                    <syl xml:id="syl-62171fbd2cdc" facs="#zone-syl-d8b50f53f356">um</syl>
+                                    <neume xml:id="neume-f299fc3147b3" facs="#z-f299fc3147b3">
+                                        <nc xml:id="nc-f299fc3147b3" facs="#z-f299fc3147b3" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="rpoeomg" facs="#q1xrs54n" form="maior"/>
+                                <syllable xml:id="syllable-979a7ef88fb7">
+                                    <syl xml:id="syl-382ed5f5b5eb" facs="#zone-syl-b01dfdf6c3ba">al</syl>
+                                    <neume xml:id="neume-979a7ef88fb7" facs="#z-979a7ef88fb7">
+                                        <nc xml:id="nc-979a7ef88fb7" facs="#z-979a7ef88fb7" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="d4jhuwj">
+                                    <syl xml:id="kf85xqp" facs="#mphlc82">le</syl>
+                                    <neume xml:id="neume-7de90b5e99ca" facs="#z-7de90b5e99ca">
+                                        <nc xml:id="nc-7de90b5e99ca" facs="#z-7de90b5e99ca" oct="3" pname="f"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="w9uuq7o">
+                                    <syl xml:id="of7pikb" facs="#snkhk0">lu</syl>
+                                    <neume xml:id="ic0pkmc">
+                                        <nc xml:id="q1vor0tm" facs="#m152lxvb" oct="3" pname="f"/>
+                                        <nc xml:id="eso5rqh" facs="#a6kvw24" oct="3" pname="e" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-303ceffc021a">
+                                    <syl xml:id="syl-e3658e57330d" facs="#zone-syl-ab6d0884771c">ya</syl>
+                                    <neume xml:id="neume-303ceffc021a" facs="#z-303ceffc021a">
+                                        <nc xml:id="nc-303ceffc021a" facs="#z-303ceffc021a-0" oct="3" pname="d" tilt="s"/>
+                                        <nc xml:id="nc-303ceffc021a-1" facs="#z-303ceffc021a-0" oct="3" pname="c" tilt="n" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <custos oct="3" pname="d" xml:id="custos-6751c61ce1a0" facs="#z-6751c61ce1a0"/>
+                                <sb n="3" facs="#sz-jsomr-stave-2" xml:id="sb-sz-jsomr-stave-2"/>
+                                <clef xml:id="clef-9c122e5ffc7a" facs="#cz-jsomr-stave-2" shape="F" line="3"/>
+                                <syllable xml:id="syllable-6a512ce4e6b2">
+                                    <syl xml:id="syl-90d10203b69f" facs="#zone-syl-79b82aaf5906">al</syl>
+                                    <neume xml:id="neume-6a512ce4e6b2" facs="#z-6a512ce4e6b2">
+                                        <nc xml:id="nc-6a512ce4e6b2" facs="#z-6a512ce4e6b2" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-3c58f0f206ba">
+                                    <syl xml:id="syl-23c180d2ceaf" facs="#zone-syl-c6def22f69a1">le</syl>
+                                    <neume xml:id="neume-3c58f0f206ba" facs="#z-3c58f0f206ba">
+                                        <nc xml:id="nc-3c58f0f206ba" facs="#z-3c58f0f206ba-0" oct="3" pname="f" tilt="s"/>
+                                        <nc xml:id="nc-3c58f0f206ba-1" facs="#z-3c58f0f206ba-0" oct="3" pname="e" tilt="n" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-06fe95242be4">
+                                    <syl xml:id="syl-be169b43883a" facs="#zone-syl-da23efd271e1">lu</syl>
+                                    <neume xml:id="neume-06fe95242be4" facs="#z-06fe95242be4">
+                                        <nc xml:id="nc-06fe95242be4" facs="#z-06fe95242be4" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-830c3dee7596">
+                                    <syl xml:id="syl-1f1adf4fb901" facs="#zone-syl-e3a0f8bac77c">ia</syl>
+                                    <neume xml:id="neume-830c3dee7596" facs="#z-830c3dee7596">
+                                        <nc xml:id="nc-830c3dee7596" facs="#z-830c3dee7596" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="uxq7asn" facs="#t1sniplx" form="maior"/>
+                                <syllable xml:id="g1a08uwp">
+                                    <syl xml:id="p7gow7s" facs="#rl47c9i">E</syl>
+                                    <neume xml:id="neume-829c6e794089" facs="#z-829c6e794089">
+                                        <nc xml:id="nc-829c6e794089" facs="#z-829c6e794089" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="se9zb01">
+                                    <neume xml:id="neume-f2e5ab4e9fe8" facs="#z-f2e5ab4e9fe8">
+                                        <nc xml:id="nc-f2e5ab4e9fe8" facs="#z-f2e5ab4e9fe8" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="z1ypyqsa" facs="#b14lxjhw">u</syl>
+                                </syllable>
+                                <syllable xml:id="v4hxj7e">
+                                    <neume xml:id="x14ilr5w">
+                                        <nc xml:id="y1gkfqi8" facs="#u1d14sh9" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="wvkmzhs" facs="#a1wz1g29">o</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-ae48d802c69d">
+                                    <syl xml:id="syl-230d4b78513f" facs="#zone-syl-70baccb97d76">u</syl>
+                                    <neume xml:id="neume-560dd46da1d1" facs="#z-560dd46da1d1">
+                                        <nc xml:id="nc-560dd46da1d1" facs="#z-560dd46da1d1" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-25c71ed650a9">
+                                    <syl xml:id="syl-7b09229d6140" facs="#zone-syl-c13b585912ef">a</syl>
+                                    <neume xml:id="neume-25c71ed650a9" facs="#z-25c71ed650a9">
+                                        <nc xml:id="nc-25c71ed650a9" facs="#z-25c71ed650a9" oct="3" pname="c"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="ns2atx3">
+                                    <syl xml:id="u1k7akbl" facs="#w2r5z99">e</syl>
+                                    <neume xml:id="neume-be5719a97652" facs="#z-be5719a97652">
+                                        <nc xml:id="nc-be5719a97652" facs="#z-be5719a97652" oct="3" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-e9c0a09baf88" facs="#z-e9c0a09baf88" form="maxima"/>
+                                <sb n="4" facs="#i7pfgis" xml:id="xo9szx1"/>
+                                <clef xml:id="clef-1afb50655f19" facs="#z-1afb50655f19" shape="F" line="3"/>
+                                <syllable xml:id="syllable-2f3b0b5afed2">
+                                    <syl xml:id="syl-e1cb5a5125ce" facs="#zone-syl-06d7787e95a2">Ius</syl>
+                                    <neume xml:id="neume-2f3b0b5afed2" facs="#z-2f3b0b5afed2">
+                                        <nc xml:id="nc-2f3b0b5afed2" facs="#z-2f3b0b5afed2-0" oct="3" pname="c"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="chigx1b">
+                                    <syl xml:id="p1be83z2" facs="#t11bvu2n">tus</syl>
+                                    <neume xml:id="oiu5khg">
+                                        <nc xml:id="r1w8bbpj" facs="#n49m868" oct="3" pname="d"/>
+                                        <nc xml:id="l1ht2mp" facs="#h1y1o9j4" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-0f653d124132">
+                                    <syl xml:id="syl-984012543074" facs="#zone-syl-349cbf8d89f6">au</syl>
+                                    <neume xml:id="neume-0f653d124132" facs="#z-0f653d124132">
+                                        <nc xml:id="nc-0f653d124132" facs="#z-0f653d124132" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <custos oct="3" pname="f" xml:id="custos-7d49b61aa452" facs="#z-7d49b61aa452"/>
+                                <sb n="5" facs="#sz-jsomr-stave-3" xml:id="sb-sz-jsomr-stave-3"/>
+                                <clef xml:id="clef-c432648dcf95" facs="#cz-jsomr-stave-3" shape="F" line="3"/>
+                                <syllable xml:id="syllable-0ad79864fe10">
+                                    <syl xml:id="syl-bdb736e2f626" facs="#zone-syl-1dde8193a981">tem</syl>
+                                    <neume xml:id="neume-0ad79864fe10" facs="#z-0ad79864fe10">
+                                        <nc xml:id="nc-0ad79864fe10" facs="#z-0ad79864fe10" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-eda3accd5fab" facs="#z-eda3accd5fab" form="maxima"/>
+                                <syllable xml:id="jok9izl">
+                                    <syl xml:id="ki0kjal" facs="#o1bdftop">in</syl>
+                                    <neume xml:id="lg78wvi">
+                                        <nc xml:id="mpqkvgp" facs="#it1qrrp" oct="3" pname="e"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="p1lnxrkx">
+                                    <syl xml:id="q1nmsafq" facs="#u1qo4kt9">per</syl>
+                                    <neume xml:id="re9c81z">
+                                        <nc xml:id="scuxcwk" facs="#oqjev6s" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-28f8130b9fee">
+                                    <syl xml:id="syl-66115cc30459" facs="#zone-syl-c361c72bd9db">pe</syl>
+                                    <neume xml:id="neume-28f8130b9fee" facs="#z-28f8130b9fee">
+                                        <nc xml:id="nc-28f8130b9fee" facs="#z-28f8130b9fee" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-438eded35972">
+                                    <syl xml:id="syl-53002ac72b39" facs="#zone-syl-aeb0764df35d">tu</syl>
+                                    <neume xml:id="neume-438eded35972" facs="#z-438eded35972">
+                                        <nc xml:id="nc-438eded35972" facs="#z-438eded35972" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-f4993ed7837e">
+                                    <syl xml:id="syl-1599965547d6" facs="#zone-syl-b41947ebe026">um</syl>
+                                    <neume xml:id="neume-f4993ed7837e" facs="#z-f4993ed7837e">
+                                        <nc xml:id="nc-f4993ed7837e" facs="#z-f4993ed7837e" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="bj0qilm">
+                                    <syl xml:id="dr0kkzc" facs="#h74l7uj">vi</syl>
+                                    <neume xml:id="n1213k1w">
+                                        <nc xml:id="fmxc8wq" facs="#b1v55918" oct="3" pname="g"/>
+                                        <nc xml:id="s137dk0d" facs="#o1gg80zq" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-263b24bd1d59">
+                                    <syl xml:id="syl-ed996008edf2" facs="#zone-syl-6eb8f1aa501c">vet</syl>
+                                    <neume xml:id="neume-263b24bd1d59" facs="#z-263b24bd1d59">
+                                        <nc xml:id="nc-263b24bd1d59" facs="#z-263b24bd1d59" oct="3" pname="g"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="ulnw11l" facs="#t17f9un1" form="maior"/>
+                                <syllable xml:id="syllable-fd0edf16e8dc">
+                                    <syl xml:id="syl-337306693929" facs="#zone-syl-0b3f92d59e64">al</syl>
+                                    <neume xml:id="neume-fd0edf16e8dc" facs="#z-fd0edf16e8dc">
+                                        <nc xml:id="nc-fd0edf16e8dc" facs="#z-fd0edf16e8dc" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-5ecbf29e5b00">
+                                    <syl xml:id="syl-bf6e44c90b14" facs="#zone-syl-730063edc824">le</syl>
+                                    <neume xml:id="neume-5ecbf29e5b00" facs="#z-5ecbf29e5b00">
+                                        <nc xml:id="nc-5ecbf29e5b00" facs="#z-5ecbf29e5b00" oct="3" pname="d"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-e354a5328601">
+                                    <syl xml:id="syl-a4018a082a90" facs="#zone-syl-6145d9a78e51">lu</syl>
+                                    <neume xml:id="neume-e354a5328601" facs="#z-e354a5328601">
+                                        <nc xml:id="nc-e354a5328601" facs="#z-e354a5328601" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="jaufaxg">
+                                    <syl xml:id="q1h1dsev" facs="#s1sgfwrr">ya</syl>
+                                    <neume xml:id="neume-522ed0bd50c3" facs="#z-522ed0bd50c3">
+                                        <nc xml:id="nc-522ed0bd50c3" facs="#z-522ed0bd50c3" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-1ed660449fa4">
+                                    <neume xml:id="neume-1ed660449fa4" facs="#z-1ed660449fa4">
+                                        <nc xml:id="nc-1ed660449fa4" facs="#z-1ed660449fa4" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="syl-4eaaabee07fd" facs="#zone-syl-61f56a22a20d">al</syl>
+                                </syllable>
+                                <syllable xml:id="z1rdomhp">
+                                    <neume xml:id="l1ilmyjg">
+                                        <nc xml:id="q17mwr3p" facs="#m1ga7ook" oct="3" pname="d"/>
+                                        <nc xml:id="mezj68s" facs="#i16uo5lq" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="o1i1rrkh" facs="#s193kbja">le</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-d5a7bbf2d294">
+                                    <syl xml:id="syl-ef28d803e7e4" facs="#zone-syl-46262c8d62e2">lu</syl>
+                                    <neume xml:id="neume-d5a7bbf2d294" facs="#z-d5a7bbf2d294">
+                                        <nc xml:id="nc-d5a7bbf2d294" facs="#z-d5a7bbf2d294" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="s13rdcoj">
+                                    <syl xml:id="tmu3rk" facs="#x1df3zzb">ia</syl>
+                                    <neume xml:id="unbabkw">
+                                        <nc xml:id="vakfie0" facs="#r17wzi3a" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="h1xlgikc" facs="#g1ytblqw" form="maxima"/>
+                                <syllable xml:id="v1odbzy1">
+                                    <neume xml:id="x20bl9r">
+                                        <nc xml:id="y1p7deeq" facs="#u85vnnc" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="wie4677" facs="#a1mx0ipg">E</syl>
+                                </syllable>
+                                <syllable xml:id="xb6trz">
+                                    <neume xml:id="jweibm6">
+                                        <nc xml:id="uf4gpvn" facs="#qqjq8dp" oct="3" pname="g"/>
+                                        <nc xml:id="s97rujs" facs="#oe5znqm" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="ssvld6d" facs="#w105kjjp">u</syl>
+                                </syllable>
+                                <syllable xml:id="syllable-d0ee1dba1eb3">
+                                    <neume xml:id="neume-b7d5aa205d69" facs="#z-b7d5aa205d69">
+                                        <nc xml:id="nc-b7d5aa205d69" facs="#z-b7d5aa205d69" oct="3" pname="b" tilt="s"/>
+                                    </neume>
+                                    <syl xml:id="syl-8f88a3b5b988" facs="#zone-syl-531a6d287ace">o</syl>
+                                </syllable>
+                                <custos oct="3" pname="g" xml:id="custos-de6c2e57b634" facs="#z-de6c2e57b634"/>
+                                <sb n="6" facs="#sz-jsomr-stave-4" xml:id="sb-sz-jsomr-stave-4"/>
+                                <clef xml:id="clef-0d2ce1873a37" facs="#cz-jsomr-stave-4" shape="F" line="3"/>
+                                <syllable xml:id="syllable-abc4dd7ec496">
+                                    <syl xml:id="syl-2a1be5f969c3" facs="#zone-syl-23cfbdf6fe13">u</syl>
+                                    <neume xml:id="neume-abc4dd7ec496" facs="#z-abc4dd7ec496">
+                                        <nc xml:id="nc-abc4dd7ec496" facs="#z-abc4dd7ec496" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="qwjak1m">
+                                    <syl xml:id="r719b16" facs="#vufa884">a</syl>
+                                    <neume xml:id="ssqyk63">
+                                        <nc xml:id="t5k9fb" facs="#p1ji9vuq" oct="3" pname="f"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="shx144h">
+                                    <syl xml:id="td682mn" facs="#x113ezzp">e</syl>
+                                    <neume xml:id="utf0l">
+                                        <nc xml:id="v1axsoo8" facs="#r15ttxjk" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-a1a3f7663212" facs="#z-a1a3f7663212" form="maxima"/>
+                                <sb n="7" facs="#l19gyysi" xml:id="ad6an24"/>
+                                <syllable xml:id="vohrxod">
+                                    <syl xml:id="c1qla51v" facs="#givmoby">Be</syl>
+                                    <neume xml:id="hygsijz">
+                                        <nc xml:id="ocyf8zt" facs="#kg3iizf" oct="3" pname="d"/>
+                                        <nc xml:id="e1bro6i8" facs="#a1o343rt" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <clef xml:id="q1j1abdn" facs="#r1450zt5" shape="C" line="4"/>
+                                <syllable xml:id="t12jg25i">
+                                    <syl xml:id="u14d8t1p" facs="#y1poronq">a</syl>
+                                    <neume xml:id="f132jz00">
+                                        <nc xml:id="a5dc1jr" facs="#w1eid7ld" oct="3" pname="g"/>
+                                        <nc xml:id="w1h70wuf" facs="#s1d8szwy" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="r6rxczi">
+                                    <syl xml:id="jk3qjdg" facs="#n7mrqds">tus</syl>
+                                    <neume xml:id="d1a6hwn2">
+                                        <nc xml:id="l1it9zjl" facs="#htcwwup" oct="3" pname="a"/>
+                                        <nc xml:id="z1gbc1e3" facs="#v5a1hr7" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="o3o6w6i">
+                                    <syl xml:id="p3kw89k" facs="#t1kzb6vd">vir</syl>
+                                    <neume xml:id="q1he53km">
+                                        <nc xml:id="r1d2duh2" facs="#n15qedzl" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="divline-fa974b6de801" facs="#z-fa974b6de801" form="maxima"/>
+                                <syllable xml:id="syllable-571755f2aa0e">
+                                    <syl xml:id="syl-54e5cf7ce7c2" facs="#zone-syl-44c0b2bc1b07">qui</syl>
+                                    <neume xml:id="neume-571755f2aa0e" facs="#z-571755f2aa0e">
+                                        <nc xml:id="nc-571755f2aa0e" facs="#z-571755f2aa0e" oct="3" pname="b" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-29d574d9438c">
+                                    <syl xml:id="syl-eeaa38ed4cdf" facs="#zone-syl-dcec0acc097b">in</syl>
+                                    <neume xml:id="neume-29d574d9438c" facs="#z-29d574d9438c">
+                                        <nc xml:id="nc-29d574d9438c" facs="#z-29d574d9438c" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-124519f31b6c">
+                                    <syl xml:id="syl-37f48f1b8614" facs="#zone-syl-6b9eef251ca9">ven</syl>
+                                    <neume xml:id="neume-124519f31b6c" facs="#z-124519f31b6c">
+                                        <nc xml:id="nc-124519f31b6c" facs="#z-124519f31b6c" oct="4" pname="d" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="e14gchv5">
+                                    <syl xml:id="labijik" facs="#n1pt4krj">tus</syl>
+                                    <neume xml:id="neume-583dc6112041" facs="#z-583dc6112041">
+                                        <nc xml:id="nc-583dc6112041" facs="#z-583dc6112041" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="pwah16y">
+                                    <syl xml:id="o4pcf7o" facs="#s1anofoh">est</syl>
+                                    <neume xml:id="b1y7mp4u">
+                                        <nc xml:id="q9kmlb2" facs="#m6eunuh" oct="3" pname="b"/>
+                                        <nc xml:id="g3u2gbi" facs="#cwve20v" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <custos oct="3" pname="a" xml:id="custos-033035107553" facs="#z-033035107553"/>
+                                <sb n="8" facs="#sz-jsomr-stave-5" xml:id="sb-sz-jsomr-stave-5"/>
+                                <clef xml:id="clef-40cf91c77b85" facs="#z-40cf91c77b85" shape="C" line="4"/>
+                                <clef xml:id="clef-8bba276b2963" facs="#cz-jsomr-stave-5" shape="F" line="2"/>
+                                <syllable xml:id="syllable-c5b63223e66a">
+                                    <syl xml:id="syl-ea76e0be7ab4" facs="#zone-syl-0569e5ca085f">si</syl>
+                                    <neume xml:id="neume-c5b63223e66a" facs="#z-c5b63223e66a">
+                                        <nc xml:id="nc-c5b63223e66a" facs="#z-c5b63223e66a" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-9664daa9303d">
+                                    <syl xml:id="syl-b12c68844e80" facs="#zone-syl-a21e6c1ffba5">ne</syl>
+                                    <neume xml:id="neume-9664daa9303d" facs="#z-9664daa9303d">
+                                        <nc xml:id="nc-9664daa9303d" facs="#z-9664daa9303d" oct="3" pname="g"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-130d14157fe8">
+                                    <syl xml:id="syl-13c611fc6cc1" facs="#zone-syl-5ee465dee467">ma</syl>
+                                    <neume xml:id="neume-130d14157fe8" facs="#z-130d14157fe8">
+                                        <nc xml:id="nc-130d14157fe8" facs="#z-130d14157fe8" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-cf75f909b2fd">
+                                    <syl xml:id="syl-17b4ea59d8de" facs="#zone-syl-544c14c10820">cu</syl>
+                                    <neume xml:id="neume-cf75f909b2fd" facs="#z-cf75f909b2fd">
+                                        <nc xml:id="nc-cf75f909b2fd" facs="#z-cf75f909b2fd" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-787296ae2d81">
+                                    <syl xml:id="syl-09176232dde0" facs="#zone-syl-f95e81829af7">la</syl>
+                                    <neume xml:id="neume-787296ae2d81" facs="#z-787296ae2d81">
+                                        <nc xml:id="nc-787296ae2d81" facs="#z-787296ae2d81" oct="4" pname="c" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-310b975f3b10">
+                                    <syl xml:id="syl-458b451d4d2e" facs="#zone-syl-d5f4a000f096">al</syl>
+                                    <neume xml:id="neume-310b975f3b10" facs="#z-310b975f3b10">
+                                        <nc xml:id="nc-310b975f3b10" facs="#z-310b975f3b10" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-a6186acef63c">
+                                    <neume xml:id="neume-a6186acef63c" facs="#z-a6186acef63c">
+                                        <nc xml:id="nc-a6186acef63c" facs="#z-a6186acef63c-0" oct="3" pname="g" tilt="s"/>
+                                        <nc xml:id="nc-a6186acef63c-1" facs="#z-a6186acef63c-0" oct="3" pname="f" tilt="n" con="e"/>
+                                    </neume>
+                                    <syl xml:id="syl-22cc19f956f6" facs="#zone-syl-809e1c2050fd">le</syl>
+                                </syllable>
+                                <syllable xml:id="n1rjw0hv">
+                                    <syl xml:id="s13hp8cv" facs="#wt451j">lu</syl>
+                                    <neume xml:id="z1b63z83">
+                                        <nc xml:id="ug57pwt" facs="#q1qlkvht" oct="3" pname="e"/>
+                                        <nc xml:id="msbwqpu" facs="#i548n4a" oct="3" pname="f" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-5448dbcd1fe5">
+                                    <syl xml:id="syl-0b759582f3b7" facs="#zone-syl-e4cee3ba9959">ya</syl>
+                                    <neume xml:id="neume-5448dbcd1fe5" facs="#z-5448dbcd1fe5">
+                                        <nc xml:id="nc-5448dbcd1fe5" facs="#z-5448dbcd1fe5-0" oct="3" pname="e" tilt="s"/>
+                                        <nc xml:id="nc-5448dbcd1fe5-1" facs="#z-5448dbcd1fe5-0" oct="3" pname="d" tilt="n" con="e"/>
+                                    </neume>
+                                </syllable>
+                                <divLine xml:id="r13e9eb7" facs="#q1q5i3on" form="maior"/>
+                                <syllable xml:id="l1232qh3">
+                                    <syl xml:id="b1toqm5a" facs="#fsoayya">et</syl>
+                                    <neume xml:id="xdxlqt7">
+                                        <nc xml:id="d4hxq0i" facs="#ziqb6nr" oct="3" pname="d"/>
+                                        <nc xml:id="x1o2ddu2" facs="#t4vdadd" oct="3" pname="e" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="z1ixv4w1">
+                                    <syl xml:id="awve62e" facs="#e1vrh95">o</syl>
+                                    <neume xml:id="b1sn9l01">
+                                        <nc xml:id="c1oteh35" facs="#y146rjhe" oct="3" pname="g" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="jt5pm2n">
+                                    <syl xml:id="r1ft7jum" facs="#vo32aj2">pe</syl>
+                                    <neume xml:id="v4ciyeh">
+                                        <nc xml:id="ty1xrep" facs="#p1eog51a" oct="3" pname="g"/>
+                                        <nc xml:id="nsbq9tf" facs="#jla734y" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="g1ybseos">
+                                    <syl xml:id="hlfvd3o" facs="#l16a9s5m">ra</syl>
+                                    <neume xml:id="id08u1h">
+                                        <nc xml:id="jaavpwi" facs="#f1we9v5p" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="syllable-473c97593bac">
+                                    <syl xml:id="syl-b1c4ccf96ea5" facs="#zone-syl-6610105b0110">tus</syl>
+                                    <neume xml:id="neume-473c97593bac" facs="#z-473c97593bac">
+                                        <nc xml:id="nc-473c97593bac" facs="#z-473c97593bac" oct="3" pname="a" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="dsof937">
+                                    <syl xml:id="e1saj1w9" facs="#i5hipna">est</syl>
+                                    <neume xml:id="f1xebff4">
+                                        <nc xml:id="g1anzj8l" facs="#c15qkp3h" oct="3" pname="g"/>
+                                    </neume>
+                                </syllable>
+                                <syllable xml:id="h5iiorl">
+                                    <syl xml:id="b1wncta0" facs="#f1u28euk">ius</syl>
+                                    <neume xml:id="t7akaaf">
+                                        <nc xml:id="d1fuh8ra" facs="#z1bg8of7" oct="3" pname="a"/>
+                                        <nc xml:id="bpi5tg" facs="#xhuo1yi" oct="3" pname="b" tilt="s"/>
+                                    </neume>
+                                </syllable>
+                                <custos oct="3" pname="a" xml:id="custos-e9dcf0d864c4" facs="#z-e9dcf0d864c4"/>
+                            </layer>
+                        </staff>
+                    </section>
+                </score>
+            </mdiv>
+        </body>
+    </music>
+</mei>
