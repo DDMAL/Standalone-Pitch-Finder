@@ -30,9 +30,12 @@ experiments/v3-square-multi/**/*.jpg
 !experiments/v3-square-multi/figures/readme/*.png
 experiments/v3-square-multi/results/*.npz
 
-# experiments/v4-hfngl-single: of the checkpoints, only the model trained on
-# every manuscript (*_all.pt) is committed; the leave-one-manuscript-out
-# folds' are rebuilt by train_single.py, and their predictions are in results/
+# experiments/v4-hfngl-single, v5-hfngl-multi: of the checkpoints, only the models
+# trained on every manuscript (*_all.pt) are committed; the leave-one-manuscript-out
+# folds' are rebuilt by train_*.py, and their predictions are in results/
 experiments/v4-hfngl-single/checkpoints/*.pt
 !experiments/v4-hfngl-single/checkpoints/*_all.pt
+experiments/v5-hfngl-multi/checkpoints/*.pt
+!experiments/v5-hfngl-multi/checkpoints/*_all.pt
 experiments/v4-hfngl-single/figures/*.png
+experiments/v5-hfngl-multi/figures/*.png

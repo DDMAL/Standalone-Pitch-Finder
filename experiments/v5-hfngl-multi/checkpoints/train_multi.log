@@ -1,0 +1,14 @@
+v5-hfngl-multi-scratch   test ms025          n= 731  glyphs entirely right  30.8%  (val  71.0% at epoch 115)   67.9s
+v5-hfngl-multi-scratch   test ms234          n= 285  glyphs entirely right  55.8%  (val  80.1% at epoch 114)   86.6s
+v5-hfngl-multi-scratch   test antiphonal     n= 230  glyphs entirely right  55.2%  (val  63.9% at epoch 107)   99.8s
+v5-hfngl-multi-scratch   test nzwt_msr03     n= 311  glyphs entirely right  66.6%  (val  75.4% at epoch 117)  102.6s
+v5-hfngl-multi-scratch   test cantus1537     n= 230  glyphs entirely right  29.6%  (val  70.5% at epoch 118)   95.7s
+v5-hfngl-multi-scratch   test windeshemense  n=  68  glyphs entirely right  57.4%  (val  72.4% at epoch 109)  105.3s
+v5-hfngl-multi-ft        test ms025          n= 731  glyphs entirely right  43.2%  (val  87.0% at epoch 45)   28.9s
+v5-hfngl-multi-ft        test ms234          n= 285  glyphs entirely right  69.1%  (val  83.5% at epoch 37)   43.4s
+v5-hfngl-multi-ft        test antiphonal     n= 230  glyphs entirely right  88.7%  (val  81.6% at epoch 48)   44.7s
+v5-hfngl-multi-ft        test nzwt_msr03     n= 311  glyphs entirely right  82.0%  (val  81.0% at epoch 45)   39.7s
+v5-hfngl-multi-ft        test cantus1537     n= 230  glyphs entirely right  58.7%  (val  84.4% at epoch 47)   41.2s
+v5-hfngl-multi-ft        test windeshemense  n=  68  glyphs entirely right  83.8%  (val  78.4% at epoch 43)   43.7s
+wrote experiments/v5-hfngl-multi/results/multi_predictions.csv
+v5-hfngl-multi-ft_all: every manuscript, val 80.9% at epoch 47

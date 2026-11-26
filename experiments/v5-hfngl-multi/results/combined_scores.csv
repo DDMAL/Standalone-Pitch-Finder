@@ -1,0 +1,55 @@
+route,group,training,notes,notes_right
+label,all,zeroshot,2587,0.5979899497487438
+label,all,scratch,2587,0.549284885968303
+label,all,ft,2587,0.7000386548125241
+label,4-line staves,zeroshot,1167,0.7986289631533847
+label,4-line staves,scratch,1167,0.7429305912596401
+label,4-line staves,ft,1167,0.8851756640959726
+label,5-line staves,zeroshot,1420,0.43309859154929575
+label,5-line staves,scratch,1420,0.3901408450704225
+label,5-line staves,ft,1420,0.547887323943662
+label,ms025,zeroshot,1110,0.4261261261261261
+label,ms025,scratch,1110,0.3855855855855856
+label,ms025,ft,1110,0.5351351351351351
+label,ms234,zeroshot,384,0.7630208333333334
+label,ms234,scratch,384,0.7083333333333334
+label,ms234,ft,384,0.8489583333333334
+label,antiphonal,zeroshot,303,0.8514851485148515
+label,antiphonal,scratch,303,0.7623762376237624
+label,antiphonal,ft,303,0.9273927392739274
+label,nzwt_msr03,zeroshot,399,0.7944862155388471
+label,nzwt_msr03,scratch,399,0.7744360902255639
+label,nzwt_msr03,ft,399,0.8771929824561403
+label,cantus1537,zeroshot,310,0.45806451612903226
+label,cantus1537,scratch,310,0.4064516129032258
+label,cantus1537,ft,310,0.5935483870967742
+label,windeshemense,zeroshot,81,0.7901234567901234
+label,windeshemense,scratch,81,0.6790123456790124
+label,windeshemense,ft,81,0.9382716049382716
+ic_class,all,zeroshot,2587,0.586393505991496
+ic_class,all,scratch,2587,0.5357557015848473
+ic_class,all,ft,2587,0.6911480479319675
+ic_class,4-line staves,zeroshot,1167,0.7900599828620394
+ic_class,4-line staves,scratch,1167,0.7275064267352185
+ic_class,4-line staves,ft,1167,0.8783204798628963
+ic_class,5-line staves,zeroshot,1420,0.41901408450704225
+ic_class,5-line staves,scratch,1420,0.37816901408450704
+ic_class,5-line staves,ft,1420,0.5373239436619718
+ic_class,ms025,zeroshot,1110,0.4072072072072072
+ic_class,ms025,scratch,1110,0.37207207207207205
+ic_class,ms025,ft,1110,0.5207207207207207
+ic_class,ms234,zeroshot,384,0.7526041666666666
+ic_class,ms234,scratch,384,0.6927083333333334
+ic_class,ms234,ft,384,0.8359375
+ic_class,antiphonal,zeroshot,303,0.8382838283828383
+ic_class,antiphonal,scratch,303,0.7425742574257426
+ic_class,antiphonal,ft,303,0.9240924092409241
+ic_class,nzwt_msr03,zeroshot,399,0.7944862155388471
+ic_class,nzwt_msr03,scratch,399,0.7669172932330827
+ic_class,nzwt_msr03,ft,399,0.8721804511278195
+ic_class,cantus1537,zeroshot,310,0.4612903225806452
+ic_class,cantus1537,scratch,310,0.4
+ic_class,cantus1537,ft,310,0.5967741935483871
+ic_class,windeshemense,zeroshot,81,0.7654320987654321
+ic_class,windeshemense,scratch,81,0.6419753086419753
+ic_class,windeshemense,ft,81,0.9382716049382716
