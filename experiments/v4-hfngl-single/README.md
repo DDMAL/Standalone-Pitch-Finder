@@ -117,28 +117,39 @@ the training glyphs, drawn at random, pick the epoch kept. A fold takes about
 
 ## Results
 
-Single-note glyphs, exact step (within one step):
+Two metrics, both over single-note glyphs:
 
-| Test manuscript | Glyphs | Zero-shot | From scratch | Fine-tuned |
-|---|---|---|---|---|
-| **all** | 1,209 | 70.5% (75.7%) | 69.1% (76.9%) | **75.8%** (79.3%) |
-| 4-line staves | 642 | **92.7%** (97.2%) | 85.2% (91.6%) | 91.9% (95.0%) |
-| 5-line staves | 567 | 45.3% (51.3%) | 50.8% (60.3%) | **57.7%** (61.6%) |
-| MS025 | 408 | 50.0% | 51.0% | 58.3% |
-| MS234 | 190 | 88.9% | 81.6% | 87.9% |
-| Antiphonal | 165 | 97.0% | 90.9% | 95.2% |
-| NZ-Wt MSR-03 | 231 | 94.4% | 86.1% | 92.6% |
-| Cantus MA 1537 | 159 | 33.3% | 50.3% | 56.0% |
-| Windeshemense | 56 | 85.7% | 76.8% | 92.9% |
+- **Exact:** the predicted step is the labelled one. This is the main
+  metric, as in v2.
+- **Within one step:** the predicted step is the labelled one or next to it,
+  one step above or below: a line read as the space beside it, or a space as
+  the line beside it. A glyph two or more steps off, which includes one read
+  a whole line too low or too high, is wrong under both metrics. The gap
+  between the two columns is the share of glyphs that are near misses.
+
+| Test manuscript | Glyphs | Zero-shot: exact | Zero-shot: within one step | From scratch: exact | From scratch: within one step | Fine-tuned: exact | Fine-tuned: within one step |
+|---|---|---|---|---|---|---|---|
+| **all** | 1,209 | 70.5% | 75.7% | 69.1% | 76.9% | **75.8%** | 79.3% |
+| 4-line staves | 642 | **92.7%** | 97.2% | 85.2% | 91.6% | 91.9% | 95.0% |
+| 5-line staves | 567 | 45.3% | 51.3% | 50.8% | 60.3% | **57.7%** | 61.6% |
+| MS025 | 408 | 50.0% | 58.1% | 51.0% | 63.7% | 58.3% | 63.7% |
+| MS234 | 190 | 88.9% | 94.2% | 81.6% | 90.0% | 87.9% | 92.6% |
+| Antiphonal | 165 | 97.0% | 100.0% | 90.9% | 93.9% | 95.2% | 95.8% |
+| NZ-Wt MSR-03 | 231 | 94.4% | 98.7% | 86.1% | 90.9% | 92.6% | 96.1% |
+| Cantus MA 1537 | 159 | 33.3% | 34.0% | 50.3% | 51.6% | 56.0% | 56.0% |
+| Windeshemense | 56 | 85.7% | 92.9% | 76.8% | 92.9% | 92.9% | 96.4% |
 
 - **On 4-line staves, v2 transfers as it is.** Zero-shot, it reads 92.7% of
   glyphs right, and fine-tuning keeps that (91.9%). Training from scratch on
-  ~1,000 glyphs is clearly worse (85.2%).
+  ~1,000 glyphs is clearly worse (85.2%). Most of the remaining errors are
+  near misses: within one step, the zero-shot model gets 97.2%.
 - **5-line staves are the problem, and the error is systematic.** Of the
   zero-shot model's 310 wrong glyphs on 5-line staves, 239 are exactly two
   steps (one line) low: it reads the staff as starting at its second line, as
-  a 4-line staff would. Fine-tuning helps (45.3% → 57.7%), but each 5-line
-  manuscript's fold has only the other one (1 or 3 pages) to learn from.
+  a 4-line staff would. These are not near misses, so within one step adds
+  little (45.3% → 51.3%; on Cantus MA 1537, 33.3% → 34.0%). Fine-tuning helps
+  (45.3% → 57.7% exact), but each 5-line manuscript's fold has only the other
+  one (1 or 3 pages) to learn from.
 - **Fine-tuning is best overall** (75.8%), and never far behind the best on
   any manuscript.
 
