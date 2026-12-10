@@ -2,54 +2,144 @@ route,group,training,notes,notes_right
 label,all,zeroshot,2587,0.5979899497487438
 label,all,scratch,2587,0.549284885968303
 label,all,ft,2587,0.7000386548125241
+label,all,ft-5line,2587,0.742945496714341
+label,all,ft-45line,2587,0.7669114804793197
+label,all,zeroshot-sq5,2587,0.7112485504445304
+label,all,ft-sq5,2587,0.7758020873598763
+label,all,ft-sq5-45line,2587,0.8032470042520293
 label,4-line staves,zeroshot,1167,0.7986289631533847
 label,4-line staves,scratch,1167,0.7429305912596401
 label,4-line staves,ft,1167,0.8851756640959726
+label,4-line staves,ft-5line,1167,0.8483290488431876
+label,4-line staves,ft-45line,1167,0.8808911739502999
+label,4-line staves,zeroshot-sq5,1167,0.7806341045415596
+label,4-line staves,ft-sq5,1167,0.8766066838046273
+label,4-line staves,ft-sq5-45line,1167,0.8800342759211653
 label,5-line staves,zeroshot,1420,0.43309859154929575
 label,5-line staves,scratch,1420,0.3901408450704225
 label,5-line staves,ft,1420,0.547887323943662
+label,5-line staves,ft-5line,1420,0.6563380281690141
+label,5-line staves,ft-45line,1420,0.6732394366197183
+label,5-line staves,zeroshot-sq5,1420,0.6542253521126761
+label,5-line staves,ft-sq5,1420,0.6929577464788732
+label,5-line staves,ft-sq5-45line,1420,0.7401408450704225
 label,ms025,zeroshot,1110,0.4261261261261261
 label,ms025,scratch,1110,0.3855855855855856
 label,ms025,ft,1110,0.5351351351351351
+label,ms025,ft-5line,1110,0.618018018018018
+label,ms025,ft-45line,1110,0.6414414414414414
+label,ms025,zeroshot-sq5,1110,0.6081081081081081
+label,ms025,ft-sq5,1110,0.6585585585585586
+label,ms025,ft-sq5-45line,1110,0.6963963963963964
 label,ms234,zeroshot,384,0.7630208333333334
 label,ms234,scratch,384,0.7083333333333334
 label,ms234,ft,384,0.8489583333333334
+label,ms234,ft-5line,384,0.828125
+label,ms234,ft-45line,384,0.8411458333333334
+label,ms234,zeroshot-sq5,384,0.7526041666666666
+label,ms234,ft-sq5,384,0.8359375
+label,ms234,ft-sq5-45line,384,0.8307291666666666
 label,antiphonal,zeroshot,303,0.8514851485148515
 label,antiphonal,scratch,303,0.7623762376237624
 label,antiphonal,ft,303,0.9273927392739274
+label,antiphonal,ft-5line,303,0.8745874587458746
+label,antiphonal,ft-45line,303,0.9306930693069307
+label,antiphonal,zeroshot-sq5,303,0.8283828382838284
+label,antiphonal,ft-sq5,303,0.9273927392739274
+label,antiphonal,ft-sq5-45line,303,0.9306930693069307
 label,nzwt_msr03,zeroshot,399,0.7944862155388471
 label,nzwt_msr03,scratch,399,0.7744360902255639
 label,nzwt_msr03,ft,399,0.8771929824561403
+label,nzwt_msr03,ft-5line,399,0.8370927318295739
+label,nzwt_msr03,ft-45line,399,0.87468671679198
+label,nzwt_msr03,zeroshot-sq5,399,0.7844611528822055
+label,nzwt_msr03,ft-sq5,399,0.8796992481203008
+label,nzwt_msr03,ft-sq5-45line,399,0.899749373433584
 label,cantus1537,zeroshot,310,0.45806451612903226
 label,cantus1537,scratch,310,0.4064516129032258
 label,cantus1537,ft,310,0.5935483870967742
+label,cantus1537,ft-5line,310,0.7935483870967742
+label,cantus1537,ft-45line,310,0.7870967741935484
+label,cantus1537,zeroshot-sq5,310,0.8193548387096774
+label,cantus1537,ft-sq5,310,0.8161290322580645
+label,cantus1537,ft-sq5-45line,310,0.896774193548387
 label,windeshemense,zeroshot,81,0.7901234567901234
 label,windeshemense,scratch,81,0.6790123456790124
 label,windeshemense,ft,81,0.9382716049382716
+label,windeshemense,ft-5line,81,0.9012345679012346
+label,windeshemense,ft-45line,81,0.9135802469135802
+label,windeshemense,zeroshot-sq5,81,0.7160493827160493
+label,windeshemense,ft-sq5,81,0.8641975308641975
+label,windeshemense,ft-sq5-45line,81,0.8271604938271605
 ic_class,all,zeroshot,2587,0.586393505991496
 ic_class,all,scratch,2587,0.5357557015848473
 ic_class,all,ft,2587,0.6911480479319675
+ic_class,all,ft-5line,2587,0.7371472748357171
+ic_class,all,ft-45line,2587,0.7560881329725551
+ic_class,all,zeroshot-sq5,2587,0.6926942404329339
+ic_class,all,ft-sq5,2587,0.7634325473521454
+ic_class,all,ft-sq5-45line,2587,0.7885581754928489
 ic_class,4-line staves,zeroshot,1167,0.7900599828620394
 ic_class,4-line staves,scratch,1167,0.7275064267352185
 ic_class,4-line staves,ft,1167,0.8783204798628963
+ic_class,4-line staves,ft-5line,1167,0.844044558697515
+ic_class,4-line staves,ft-45line,1167,0.8740359897172236
+ic_class,4-line staves,zeroshot-sq5,1167,0.7712082262210797
+ic_class,4-line staves,ft-sq5,1167,0.8731790916880892
+ic_class,4-line staves,ft-sq5-45line,1167,0.8748928877463582
 ic_class,5-line staves,zeroshot,1420,0.41901408450704225
 ic_class,5-line staves,scratch,1420,0.37816901408450704
 ic_class,5-line staves,ft,1420,0.5373239436619718
+ic_class,5-line staves,ft-5line,1420,0.6492957746478873
+ic_class,5-line staves,ft-45line,1420,0.6591549295774648
+ic_class,5-line staves,zeroshot-sq5,1420,0.6281690140845071
+ic_class,5-line staves,ft-sq5,1420,0.6732394366197183
+ic_class,5-line staves,ft-sq5-45line,1420,0.717605633802817
 ic_class,ms025,zeroshot,1110,0.4072072072072072
 ic_class,ms025,scratch,1110,0.37207207207207205
 ic_class,ms025,ft,1110,0.5207207207207207
+ic_class,ms025,ft-5line,1110,0.6081081081081081
+ic_class,ms025,ft-45line,1110,0.6225225225225225
+ic_class,ms025,zeroshot-sq5,1110,0.5747747747747748
+ic_class,ms025,ft-sq5,1110,0.6333333333333333
+ic_class,ms025,ft-sq5-45line,1110,0.6666666666666666
 ic_class,ms234,zeroshot,384,0.7526041666666666
 ic_class,ms234,scratch,384,0.6927083333333334
 ic_class,ms234,ft,384,0.8359375
+ic_class,ms234,ft-5line,384,0.8125
+ic_class,ms234,ft-45line,384,0.828125
+ic_class,ms234,zeroshot-sq5,384,0.7421875
+ic_class,ms234,ft-sq5,384,0.8229166666666666
+ic_class,ms234,ft-sq5-45line,384,0.8177083333333334
 ic_class,antiphonal,zeroshot,303,0.8382838283828383
 ic_class,antiphonal,scratch,303,0.7425742574257426
 ic_class,antiphonal,ft,303,0.9240924092409241
+ic_class,antiphonal,ft-5line,303,0.8778877887788779
+ic_class,antiphonal,ft-45line,303,0.9273927392739274
+ic_class,antiphonal,zeroshot-sq5,303,0.8217821782178217
+ic_class,antiphonal,ft-sq5,303,0.9306930693069307
+ic_class,antiphonal,ft-sq5-45line,303,0.9306930693069307
 ic_class,nzwt_msr03,zeroshot,399,0.7944862155388471
 ic_class,nzwt_msr03,scratch,399,0.7669172932330827
 ic_class,nzwt_msr03,ft,399,0.8721804511278195
+ic_class,nzwt_msr03,ft-5line,399,0.8345864661654135
+ic_class,nzwt_msr03,ft-45line,399,0.8696741854636592
+ic_class,nzwt_msr03,zeroshot-sq5,399,0.7794486215538847
+ic_class,nzwt_msr03,ft-sq5,399,0.87468671679198
+ic_class,nzwt_msr03,ft-sq5-45line,399,0.8947368421052632
 ic_class,cantus1537,zeroshot,310,0.4612903225806452
 ic_class,cantus1537,scratch,310,0.4
 ic_class,cantus1537,ft,310,0.5967741935483871
+ic_class,cantus1537,ft-5line,310,0.7967741935483871
+ic_class,cantus1537,ft-45line,310,0.7903225806451613
+ic_class,cantus1537,zeroshot-sq5,310,0.8193548387096774
+ic_class,cantus1537,ft-sq5,310,0.8161290322580645
+ic_class,cantus1537,ft-sq5-45line,310,0.9
 ic_class,windeshemense,zeroshot,81,0.7654320987654321
 ic_class,windeshemense,scratch,81,0.6419753086419753
 ic_class,windeshemense,ft,81,0.9382716049382716
+ic_class,windeshemense,ft-5line,81,0.9135802469135802
+ic_class,windeshemense,ft-45line,81,0.9135802469135802
+ic_class,windeshemense,zeroshot-sq5,81,0.6790123456790124
+ic_class,windeshemense,ft-sq5,81,0.8888888888888888
+ic_class,windeshemense,ft-sq5-45line,81,0.8395061728395061

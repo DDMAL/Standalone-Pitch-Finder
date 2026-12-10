@@ -17,8 +17,9 @@ CKPT = HERE / "checkpoints"
 RESULTS = HERE / "results"
 FIGURES = HERE / "figures"
 V4_DATASET = V4 / "dataset"
+DATASET = V4_DATASET  # v4's dataset modules (extra_line.py) import it from "paths", which is this module here
 NOTES_CSV = V2 / "dataset" / "notes.csv"
 
-for p in (ROOT / "scripts", V4, V3, V3 / "dataset", V2 / "dataset", V2):
+for p in (ROOT / "scripts", V4, V4_DATASET, V3, V3 / "dataset", V2 / "dataset", V2):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))

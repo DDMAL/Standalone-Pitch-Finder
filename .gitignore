@@ -37,5 +37,8 @@ experiments/v4-hfngl-single/checkpoints/*.pt
 !experiments/v4-hfngl-single/checkpoints/*_all.pt
 experiments/v5-hfngl-multi/checkpoints/*.pt
 !experiments/v5-hfngl-multi/checkpoints/*_all.pt
+# ...and the square-notation models pretrained with synthetic 5-line staves
+!experiments/v4-hfngl-single/checkpoints/cls_aug_bbox128_shift15_5line.pt
+!experiments/v5-hfngl-multi/checkpoints/neume_pairs_w02_c16_5line.pt
 experiments/v4-hfngl-single/figures/*.png
 experiments/v5-hfngl-multi/figures/*.png

@@ -78,7 +78,7 @@ def combined(v5_rows, groups):
     path = V4 / "results" / "single_predictions.csv"
     if not path.exists():
         return
-    v4_pred = {(r["config"].rsplit("-", 1)[1], r["page"], r["glyph"]): r["pred"] for r in csv.DictReader(open(path))}
+    v4_pred = {(r["config"][len("v4-hfngl-single-"):], r["page"], r["glyph"]): r["pred"] for r in csv.DictReader(open(path))}
     shapes = load_neume_shapes(NEUME_CSV)
     class_name = {(r["page"], r["glyph"]): r["class_name"] for r in csv.DictReader(open(V4_DATASET / "glyphs.csv"))}
 
@@ -90,13 +90,17 @@ def combined(v5_rows, groups):
         return intervals is not None and len(intervals) == 1
 
     routes = {"label": lambda r: r["n_true"] == "1", "ic_class": ic_single}
+    # the ways of training both versions were run with (zeroshot, scratch, ft, ft-5line, ...)
+    tags = [c[len("v5-hfngl-multi-"):] for c in dict.fromkeys(r["config"] for r in v5_rows)]
+    tags = sorted((t for t in tags if any(k[0] == t for k in v4_pred)),
+                  key=lambda t: (["zeroshot", "scratch", "ft"] + [t]).index(t))
     out = []
     for route, to_v4 in routes.items():
         print(f"\nper note, v4 on single-note glyphs + v5 on multi-note glyphs, routed by {route}:")
-        print(f"{'group':16s} " + " ".join(f"{t:>12s}" for t in ("zero-shot", "scratch", "fine-tuned")) + "   notes")
+        print(f"{'group':16s} " + " ".join(f"{t:>12s}" for t in tags) + "   notes")
         for g, keep in groups:
             cells = []
-            for tag in ("zeroshot", "scratch", "ft"):
+            for tag in tags:
                 right = total = 0
                 for r in v5_rows:
                     if r["config"] != f"v5-hfngl-multi-{tag}" or not keep(r):
