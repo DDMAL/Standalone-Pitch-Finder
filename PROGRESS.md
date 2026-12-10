@@ -1,8 +1,9 @@
 # Progress
 
-Status as of 2026-10-16. The last commit on `main` is `d9c8aad` (2026-09-01).
-Accuracy numbers here were recomputed on 2026-10-16 from the committed code and
-labels, not copied from older docs.
+Status as of 2026-12-10. The last commit on `main` is `a2a940a` (2026-12-10).
+Algorithm #1's numbers were recomputed on 2026-10-16 from the committed code and
+labels; its code has not changed since. The CNN numbers are from each
+experiment's README and `results/`.
 
 ## Current status
 
@@ -10,9 +11,11 @@ labels, not copied from older docs.
 |---|---|
 | Algorithm #1 (`pitch_finder.py`) | Splits each neume into its notes and places them from one pixel-measured notehead. The default mode since July; unchanged since 2026-08-05. |
 | Algorithm #2 (`rodan_pitch_finder.py`) | Reimplementation of Rodan's pitch finder, kept as an independent baseline. Not scored against the labels yet. |
-| Ground truth | 2607 hand-labeled stave steps on 1873 glyphs across 13 Hufnagel pages. Stave steps only: there is no pitch-name or MEI ground truth, and no square-notation page is labeled. |
+| Ground truth | 2607 hand-labeled stave steps on 1873 glyphs across 13 Hufnagel pages. For square notation, the CNN experiments use DDMAL's corrected MEI (Einsiedeln, MS73, and Salzinnes as an unseen test); one more Hufnagel page (NZ-Wt MSR-03 001v) has colleague-checked MEI. No square-notation page is hand-labeled, and neither algorithm has been scored against the MEI. |
 | Algorithm #1 accuracy | 81.6% of labeled notes (2127/2607) get the right stave step. 73.0% of glyphs (1367/1873) get every note right. Per-page numbers are in [ANNOTATION_PROGRESS.md](ANNOTATION_PROGRESS.md). Recompute them with `scripts/score_stave_steps.py`. |
-| Stave-step CNN ([experiments/v1-hfngl-old](experiments/v1-hfngl-old/README.md)) | Single-note glyphs only. On the same 233 test glyphs, the classifier trained with augmentation beats algorithm #1: 93.6% vs 88.4% with hand-corrected staff lines, and 69.5% vs 55.8% with uncorrected ones. |
+| First stave-step CNN ([v1-hfngl-old](experiments/v1-hfngl-old/README.md)) | Hufnagel, single-note glyphs, crops cut from the staff lines. On the same 233 test glyphs, the classifier trained with augmentation beats algorithm #1: 93.6% vs 88.4% with hand-corrected staff lines, and 69.5% vs 55.8% with uncorrected ones. |
+| Staff-free CNN, square notation ([v2-square](experiments/v2-square/README.md), [v3-square-multi](experiments/v3-square-multi/README.md)) | Reads the stave step from a crop around the note's box, with no staff lines. Single-note neumes: 98.8% on test pages, 100% on Salzinnes. Multi-note neumes, one crop per neume: 92.4% entirely right on test pages, 88.3% on Salzinnes. |
+| Staff-free CNN, Hufnagel ([v4-hfngl-single](experiments/v4-hfngl-single/README.md), [v5-hfngl-multi](experiments/v5-hfngl-multi/README.md)) | v2's and v3's models, pretrained on square notation with synthetic 5-line staves and fine-tuned on Hufnagel. Leave one manuscript out over 6 manuscripts: 86.5% of single-note glyphs, 56.2% of multi-note glyphs entirely right, 80.3% of all notes (74.0% on 5-line staves). Cross-validation only: no held-out Hufnagel test, and no final model for this configuration yet. Not part of `run_pitch_finding.py` yet. |
 | Staff lines | On 5 of the 13 pages, staff-finding was wrong enough that the lines were fixed by hand (`fix_stafflines.py`). `staff_finding_rerun/` holds a fresh staff-finding run for all 13 pages. |
 | Tests | 157 passing (`cd scripts && python -m pytest script_tests/`). |
 
@@ -34,10 +37,21 @@ labels, not copied from older docs.
   warning. Reading the flag at load time would remove this trap.
 - **Algorithm #2 has not been scored.** Scoring it against the same labels would give
   the first measured comparison between the two algorithms.
-- **The CNN only handles single-note glyphs.** Multi-note neumes are still split by
-  algorithm #1.
-- **The square-notation folios are untouched.** Six are in `bbox-ground-truths/`;
-  none has a page folder or labels yet.
+- **Multi-note Hufnagel glyphs are the CNNs' weak point** (56.2% entirely right).
+  Of the errors, 114 glyphs lose a note, almost always the last, mostly in MS025;
+  most of the others read the first note right and pull a later note towards
+  it. Even with the right note count, at most 65.8% would be entirely right. See
+  the v5 README.
+- **No held-out Hufnagel test.** The CNNs' Hufnagel design was chosen on the same
+  6 manuscripts it is scored on. New labeled pages, ideally from new manuscripts,
+  would give a clean test and more multi-note glyphs; until then no Hufnagel model
+  is trained on every manuscript for the current configuration.
+- **The CNNs are not in the pipeline.** `run_pitch_finding.py` still uses
+  algorithm #1 only. Routing glyphs to the single- or multi-note model by IC class
+  name, and using the class's note count, are the obvious first steps.
+- **The square-notation folios in `bbox-ground-truths/` are untouched.** Six are
+  there; none has labels yet. (v2 and v3 use other square-notation pages, with
+  MEI.)
 - **The octave for each clef** (`CLEF_OCTAVE_REFERENCE`) is still a placeholder.
 
 ## Timeline
@@ -51,6 +65,10 @@ labels, not copied from older docs.
 | 08-22 to 08-27 | Kun Fang | v1 stave-step CNN experiment |
 | 09-01 | Kun Fang | Staff-finding rerun for the 13 pages, data provenance notes |
 | 10-16 | Yueqiao Zhang | Scoring script for algorithm #1 against the labels, docs brought up to date |
+| 10-22 to 10-29 | Kun Fang | v2: staff-free single-note CNN on square notation, MEI ground truth checked against the images, Salzinnes test; MS73 box scale fixed and v2 retrained |
+| 11-13 | Kun Fang | v3: multi-note neumes on square notation |
+| 11-26 | Kun Fang | v4 and v5: v2 and v3 transferred to Hufnagel; experiment folders renamed |
+| 12-10 | Kun Fang | Synthetic staff lines for 5-line staves in v4 and v5 |
 
 All dates are in 2026.
 
@@ -164,5 +182,9 @@ A short summary, so the split of work is clear. The commit history has the detai
   pages. Rebuilt `MS025a-02` at the correct image scale. Fixed `staff_regroup` so
   that a zero-width staff line no longer crashes it.
 - The `experiments/v1-hfngl-old` stave-step CNN.
+- The staff-free CNN experiments v2 to v5: the square-notation dataset from
+  DDMAL's MEI and its checks, the single-note and neume models, the Hufnagel
+  dataset (with one MEI page), the transfer to Hufnagel, and the synthetic
+  5-line staves.
 - `bbox-ground-truths/` (Gen's 18 folios), `staff_finding_rerun/`, and the data
   provenance section of the README.

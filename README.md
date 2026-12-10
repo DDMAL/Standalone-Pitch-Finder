@@ -8,9 +8,29 @@ pitch when a clef is available.
 
 Algorithm #1's stave steps are now measured against hand labels. On 13 Hufnagel
 pages, 81.6% of 2607 labeled notes land on the right line or space, and 73.0% of
-glyphs get every note right. There is still no pitch-name or MEI ground truth.
+glyphs get every note right. Its pitch names have no ground truth yet.
 [PROGRESS.md](PROGRESS.md) has the current state, open questions, and who did what.
 [ANNOTATION_PROGRESS.md](ANNOTATION_PROGRESS.md) has the numbers for each page.
+
+Alongside the two algorithms, `experiments/` holds a line of small CNNs that
+read a note's stave step from an image crop around its box, **without any staff
+lines** (v2 onwards). Each version has its own README:
+
+| Version | Notation, glyphs | Ground truth | Result |
+|---|---|---|---|
+| [v1-hfngl-old](experiments/v1-hfngl-old/README.md) | Hufnagel, single-note; crops cut from the staff lines | the 13 hand-labeled pages | 93.6% of 233 test glyphs |
+| [v2-square](experiments/v2-square/README.md) | square notation, single-note | DDMAL's corrected MEI (Einsiedeln, MS73) | 98.8% on test pages; 100% on Salzinnes, an unseen manuscript |
+| [v3-square-multi](experiments/v3-square-multi/README.md) | square notation, multi-note neumes | the same | 92.4% of multi-note neumes entirely right; 88.3% on Salzinnes |
+| [v4-hfngl-single](experiments/v4-hfngl-single/README.md) | Hufnagel, single-note | the 13 hand-labeled pages + one MEI page | 86.5% of single-note glyphs |
+| [v5-hfngl-multi](experiments/v5-hfngl-multi/README.md) | Hufnagel, multi-note | the same | 56.2% of multi-note glyphs entirely right; with v4, 80.3% of notes |
+
+v4 and v5 start from v2's and v3's models, pretrained on square notation with
+synthetic 5-line staves and fine-tuned on Hufnagel. Their scores are
+leave-one-manuscript-out cross-validation: each glyph is read by a model that
+never saw its manuscript. They are not comparable as they stand with
+algorithm #1's 81.6%, which reads the same pages with their staff lines (5
+pages hand-corrected) and over a slightly different set of glyphs. The CNNs are
+not part of `run_pitch_finding.py` yet.
 
 To recompute the numbers after changing algorithm #1:
 
@@ -43,7 +63,13 @@ scripts/
   score_stave_steps.py            score algorithm #1's stave steps against the hand labels
   script_tests/                   pytest unit tests
 <page folders>/                    input/ (image + IC XML + staff JSON), output/, and labels/ on labeled pages
-experiments/v1-hfngl-old/          stave-step CNN experiment (see its own README)
+experiments/                       stave-step CNN experiments, each with its own README:
+  v1-hfngl-old/                    Hufnagel single-note CNN on staff-line crops (the first one)
+  v2-square/                       square notation, single-note, staff-free
+  v3-square-multi/                 square notation, multi-note neumes
+  v4-hfngl-single/                 Hufnagel single-note (v2 transferred); also the Hufnagel dataset
+  v5-hfngl-multi/                  Hufnagel multi-note (v3 transferred)
+data/                              gitignored: MEI, page images and crop caches the experiments build
 bbox-ground-truths/                Gen's neume-splitting bbox annotations (18 folios) the labeled pages were built from
 staff_finding_rerun/               fresh staff-finding run on the 13 labeled pages
 neumes-cheatsheet/                 neume class -> MEI/interval lookup CSV
@@ -282,7 +308,9 @@ cd scripts && python -m pytest script_tests/ -v   # 157 passing
 - Column detection assumes some stave crosses the gap a decorated initial leaves
   inside a stave; a crop holding one interrupted stave and nothing else would
   have that stave split as if it were two columns.
-- The hand labels cover stave steps on 13 Hufnagel pages only. There is no
-  pitch-name or MEI ground truth, and no square-notation page is labeled.
+- The hand labels cover stave steps on 13 Hufnagel pages only, and no
+  square-notation page is hand-labeled. The CNN experiments also use DDMAL's
+  corrected MEI (square notation, and one Hufnagel page), but neither algorithm
+  has been scored against it.
 - The stave grouping saved by `fix_stafflines.py` is only used with
   `--no-regroup`. Nothing reads its `manually_grouped` flag automatically.

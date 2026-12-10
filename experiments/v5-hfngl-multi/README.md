@@ -230,6 +230,34 @@ The last three columns are glyphs entirely right.
 - **By note count** (best model, entirely right): two notes 60.9% (first
   round 50.9%), three notes 25.6% (19.8%).
 
+**Where the best model still goes wrong** (`eval_multi.py`, 283 of the 646
+multi-note glyphs):
+
+| Kind of error | Glyphs |
+|---|---|
+| right count, first note right, a later one off | 96 |
+| too few notes, the first ones right (the last note dropped) | 82 |
+| right count, first note off | 44 |
+| too few notes, other | 32 |
+| too many notes | 19 |
+| right count, whole glyph shifted (mostly one line low) | 10 |
+
+- **The later notes are the problem, more than the count.** When a later note
+  is off, it is mostly pulled towards the first: a clivis descends too little,
+  a podatus rises too little. Decoding the cross-validation models with the
+  labelled note count instead of their own gets 65.8% entirely right, and with
+  the note count IC's class name gives, 58.2% (measured once from the fold
+  models' outputs; not part of `eval_multi.py`). So even a perfect count leaves
+  a third of the glyphs wrong.
+- **Dropped notes are concentrated**: 92 of the 114 glyphs with too few notes
+  are in MS025, and glyphs under 2 units wide are 36% right. Distrophas, two
+  notes on one step, are 4 of 16.
+- **The 5-line problem is mostly gone** for multi-note glyphs: 10 whole-glyph
+  shifts.
+- IC's class name agrees with the labelled note count on 88.1% of the 624
+  multi-note glyphs that have one, the model on 78.8%. Where the class's contour and the labels disagree, the
+  page mostly shows IC misclassifying the glyph, not a wrong label.
+
 **Single-note glyphs**, v5 against v4, exact step: the best configuration
 gets 78.6% in v5 and 86.5% in v4, so single-note glyphs still go to v4.
 

@@ -8,10 +8,11 @@ staff position, and a pitch (or the reason there isn't one), plus debug overlays
 Two independent algorithms live here: `pitch_finder.py` (**algorithm #1**, ours,
 decomposes multi-note neumes) and `rodan_pitch_finder.py` (**algorithm #2**, a
 reimplementation of Rodan's heuristic pitch finder, one pitch per glyph). The only
-ground truth is hand-labeled **stave steps** on 13 Hufnagel pages (2607 notes, in
-`<page>/labels/human_annotated_stave_steps.json`). Algorithm #1 scores 81.6% per
-note against it. Algorithm #2 is unscored, and no pitch-name or MEI ground truth
-exists. See `README.md` for the narrative version, `PLAN-neume-anchors.md` for
+hand-made ground truth is labeled **stave steps** on 13 Hufnagel pages (2607 notes,
+in `<page>/labels/human_annotated_stave_steps.json`). Algorithm #1 scores 81.6% per
+note against it; algorithm #2 is unscored. The staff-free CNN experiments in
+`experiments/` (v2 to v5, see below) also use DDMAL's corrected MEI as ground truth.
+See `README.md` for the narrative version, `PLAN-neume-anchors.md` for
 design rationale, `PROGRESS.md` for status, open questions and who did what, and
 `ANNOTATION_PROGRESS.md` for per-page numbers.
 
@@ -392,6 +393,18 @@ lines: `staff_originals/` holds the true pre-correction staff geometry of the 5
 hand-fixed pages. Checkpoints are committed (`*.pt` is gitignored except
 `experiments/*/checkpoints/*.pt`). It needs `torch`, which the `pitch-finding`
 env does not have.
+
+### `experiments/v2-square/` to `v5-hfngl-multi/` — staff-free CNNs
+
+Each has its own README; PROGRESS.md and the root README summarize them. They
+read a glyph's stave steps from a crop around its box with no staff lines: v2
+single notes and v3 whole neumes on square notation (MEI ground truth under the
+gitignored `data/`), v4 and v5 the same on Hufnagel (v4's `dataset/` builds the
+Hufnagel dataset both use, from the 13 labeled pages and one MEI page). v3 builds
+on v2's code, v4 and v5 on both, through each version's `paths.py`; their own
+modules are named so as not to shadow v2's and v3's. Hufnagel scores are
+leave-one-manuscript-out cross-validation only. They need `torch`, `scipy` and
+`Pillow`, and are not wired into `run_pitch_finding.py`.
 
 ### Data folders
 

@@ -15,8 +15,13 @@ training. Two ways to tell the glyphs apart:
             no v4 prediction (it was never in v4's test set): its notes count as
             wrong, so this is a lower bound.
 
+Last, how the best configuration (BEST) gets multi-note glyphs wrong: too few or
+too many notes, which notes a short reading keeps, and among glyphs with the
+right count, whether the whole glyph is shifted or a later note is off.
+
     python eval_multi.py   # -> results/multi_scores.csv, results/combined_scores.csv
 """
+import collections
 import csv
 
 import numpy as np
@@ -71,6 +76,7 @@ def main():
         w.writeheader()
         w.writerows(out)
     combined(rows, groups)
+    errors(rows)
 
 
 def combined(v5_rows, groups):
@@ -123,6 +129,32 @@ def combined(v5_rows, groups):
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)
+
+
+BEST = "v5-hfngl-multi-ft-sq5-45line"
+
+
+def errors(rows):
+    """Kinds of error on the multi-note glyphs, for BEST."""
+    def kind(t, p):
+        if p == t:
+            return "right"
+        if len(p) < len(t):
+            return "too few notes, " + ("the first ones right" if p == t[:len(p)] else "other")
+        if len(p) > len(t):
+            return "too many notes"
+        d = {b - a for a, b in zip(t, p)}
+        if len(d) == 1:
+            return "right count, whole glyph shifted"
+        return "right count, first note right, a later one off" if p[0] == t[0] else "right count, first note off"
+    rs = [r for r in rows if r["config"] == BEST and r["n_true"] != "1"]
+    if not rs:
+        return
+    k = collections.Counter(kind([int(v) for v in r["steps_true"].split()], [int(v) for v in r["steps_pred"].split()])
+                            for r in rs)
+    print(f"\nmulti-note glyphs, {BEST}: kinds of error")
+    for name, n in k.most_common():
+        print(f"  {name:48s} {n:4d}  {100 * n / len(rs):5.1f}%")
 
 
 if __name__ == "__main__":
